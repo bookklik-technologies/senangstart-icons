@@ -5,7 +5,7 @@ title: Steam Train
 # Steam Train
 
 <div style="display: flex; justify-content: center; padding: 2rem; background: var(--vp-c-bg-soft); border-radius: 8px; margin: 1rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5h6v9H3v-9ZM9 10.5h9v6H9M2.25 7.5h7.5M15 10.5V6.75h3v3.75M14.25 6.75h4.5M18 13.5l3.75 3.75H18M3.75 18.75a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0ZM11.25 18.75a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0ZM8.25 18.75h3M16.5 3.75h0M20.25 2.25h0"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 10.5a5.25 5.25 0 1 0 10.5 0a5.25 5.25 0 1 0 -10.5 0ZM11.5 10.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM12 10.5h.01M12 5.25v-3M9.75 2.25h4.5M3.75 15.75H20.25M5.25 15.75 3 21.75H21L18.75 15.75M12 15.75v6M8.625 15.75 7.5 21.75M15.375 15.75 16.5 21.75"></path></svg>
 </div>
 
 ## Penggunaan
@@ -42,19 +42,19 @@ console.log(svg);
 |------|-------|
 | **Nama** | Steam Train |
 | **Slug** | `steam-train` |
-| **Tag** | `steam-train`, `steam`, `train`, `locomotive`, `railway`, `railroad`, `transport`, `travel` |
+| **Tag** | `steam-train`, `steam engine`, `locomotive`, `railway`, `heritage`, `vintage`, `rail`, `transport` |
 
 ## Laluan SVG
 
 ```
-M3 7.5h6v9H3v-9ZM9 10.5h9v6H9M2.25 7.5h7.5M15 10.5V6.75h3v3.75M14.25 6.75h4.5M18 13.5l3.75 3.75H18M3.75 18.75a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0ZM11.25 18.75a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0ZM8.25 18.75h3M16.5 3.75h0M20.25 2.25h0
+M6.75 10.5a5.25 5.25 0 1 0 10.5 0a5.25 5.25 0 1 0 -10.5 0ZM11.5 10.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM12 10.5h.01M12 5.25v-3M9.75 2.25h4.5M3.75 15.75H20.25M5.25 15.75 3 21.75H21L18.75 15.75M12 15.75v6M8.625 15.75 7.5 21.75M15.375 15.75 16.5 21.75
 ```
 
 ## SVG Mentah
 
 ```html
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M3 7.5h6v9H3v-9ZM9 10.5h9v6H9M2.25 7.5h7.5M15 10.5V6.75h3v3.75M14.25 6.75h4.5M18 13.5l3.75 3.75H18M3.75 18.75a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0ZM11.25 18.75a2.25 2.25 0 1 0 4.5 0 2.25 2.25 0 1 0-4.5 0ZM8.25 18.75h3M16.5 3.75h0M20.25 2.25h0"></path>
+  <path d="M6.75 10.5a5.25 5.25 0 1 0 10.5 0a5.25 5.25 0 1 0 -10.5 0ZM11.5 10.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM12 10.5h.01M12 5.25v-3M9.75 2.25h4.5M3.75 15.75H20.25M5.25 15.75 3 21.75H21L18.75 15.75M12 15.75v6M8.625 15.75 7.5 21.75M15.375 15.75 16.5 21.75"></path>
 </svg>
 ```
 

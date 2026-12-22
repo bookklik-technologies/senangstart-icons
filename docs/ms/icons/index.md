@@ -4,7 +4,7 @@ title: Pustaka Ikon
 
 # Pustaka Ikon
 
-Layari semua **357** ikon yang tersedia dalam SenangStart Icons.
+Layari semua **562** ikon yang tersedia dalam SenangStart Icons.
 
 ## Penggunaan
 
@@ -118,6 +118,46 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Arrow Down</span>
 </a>
 
+<a href="./arrow-up-right" class="icon-card" title="arrow-up-right, diagonal, external, outgoing, sent, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8.25 6H18v9.75"></path></svg>
+  <span>Arrow Up Right</span>
+</a>
+
+<a href="./arrow-down-left" class="icon-card" title="arrow-down-left, diagonal, incoming, received, deposit, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M15.75 18H6V8.25"></path></svg>
+  <span>Arrow Down Left</span>
+</a>
+
+<a href="./arrow-up-left" class="icon-card" title="arrow-up-left, diagonal, back, corner, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 18 6 6M15.75 6H6v9.75"></path></svg>
+  <span>Arrow Up Left</span>
+</a>
+
+<a href="./arrow-down-right" class="icon-card" title="arrow-down-right, diagonal, corner, next, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M8.25 18H18V8.25"></path></svg>
+  <span>Arrow Down Right</span>
+</a>
+
+<a href="./arrow-up-circle" class="icon-card" title="arrow-up-circle, upload, scroll to top, increase, button, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 10.5A7.5 7.5 0 0 0 4.5 14.25A7.5 7.5 0 0 0 19.5 14.25A7.5 7.5 0 0 0 18.5 10.5M12 15.75V2.25M8.625 5.625 12 2.25l3.375 3.375"></path></svg>
+  <span>Arrow Up Circle</span>
+</a>
+
+<a href="./arrow-down-circle" class="icon-card" title="arrow-down-circle, download, scroll down, decrease, button, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 13.5A7.5 7.5 180 0 0 19.5 9.75A7.5 7.5 180 0 0 4.5 9.75A7.5 7.5 180 0 0 5.5 13.5M12 8.25L12 21.75M15.38 18.38L12 21.75L8.63 18.38"></path></svg>
+  <span>Arrow Down Circle</span>
+</a>
+
+<a href="./arrow-left-circle" class="icon-card" title="arrow-left-circle, back, previous, return, button, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 18.5A7.5 7.5 270 0 0 14.25 19.5A7.5 7.5 270 0 0 14.25 4.5A7.5 7.5 270 0 0 10.5 5.5M15.75 12L2.25 12M5.63 15.38L2.25 12L5.62 8.63"></path></svg>
+  <span>Arrow Left Circle</span>
+</a>
+
+<a href="./arrow-right-circle" class="icon-card" title="arrow-right-circle, next, continue, proceed, button, navigate">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 5.5A7.5 7.5 90 0 0 9.75 4.5A7.5 7.5 90 0 0 9.75 19.5A7.5 7.5 90 0 0 13.5 18.5M8.25 12L21.75 12M18.38 8.63L21.75 12L18.38 15.38"></path></svg>
+  <span>Arrow Right Circle</span>
+</a>
+
 <a href="./arrow-long-left" class="icon-card" title="back, previous, direction, pointer, west, arrow-long-left">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 15.75L3 12m0 0l3.75-3.75M3 12h18"></path></svg>
   <span>Arrow Long Left</span>
@@ -161,6 +201,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./rotate-minus" class="icon-card" title="rotate, rotate-minus">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 108.25-8.25c-2.3 0-4.5 1-6 2.5L3.75 8.5m0-4.5v4.5h4.5m.75 3.5L15 12"></path></svg>
   <span>Rotate Minus</span>
+</a>
+
+<a href="./undo" class="icon-card" title="undo, revert, back, history, edit, restore">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 15 3 9.75 8.25 4.5M3 9.75h9.75c5.25 0 8.25 3.375 8.25 9.75"></path></svg>
+  <span>Undo</span>
+</a>
+
+<a href="./redo" class="icon-card" title="redo, repeat, forward, history, edit, reapply">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.75 15 21 9.75 15.75 4.5M21 9.75h-9.75C6 9.75 3 13.125 3 19.5"></path></svg>
+  <span>Redo</span>
 </a>
 
 <a href="./arrow-top-right-on-square" class="icon-card" title="external, link, open, export, new tab, share, arrow-top-right-on-square">
@@ -308,6 +358,21 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>X Circle</span>
 </a>
 
+<a href="./plus-circle" class="icon-card" title="plus-circle, add, create, new, increase, insert">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0ZM12 8.25v7.5M8.25 12h7.5"></path></svg>
+  <span>Plus Circle</span>
+</a>
+
+<a href="./minus-circle" class="icon-card" title="minus-circle, remove, subtract, decrease, collapse, exclude">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0ZM8.25 12h7.5"></path></svg>
+  <span>Minus Circle</span>
+</a>
+
+<a href="./ban" class="icon-card" title="ban, block, forbidden, prohibited, not allowed, restrict">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0ZM5.636 5.636 18.364 18.364"></path></svg>
+  <span>Ban</span>
+</a>
+
 <a href="./exclamation-circle" class="icon-card" title="error, warning, alert, attention, problem, exclamation-circle">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"></path></svg>
   <span>Exclamation Circle</span>
@@ -343,6 +408,26 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Bell Slash</span>
 </a>
 
+<a href="./bell-plus" class="icon-card" title="bell-plus, add alert, subscribe, notification, reminder">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.86 17.08A23.85 23.85 0 0 0 20.31 15.77A8.97 8.97 0 0 1 18.02 10.4M13.84 3.29A6 6 0 0 0 6 9V9.75A8.97 8.97 0 0 1 3.69 15.77C5.42 16.41 7.25 16.86 9.14 17.08M14.86 17.08A24.25 24.25 0 0 1 9.14 17.08M14.86 17.08A3 3 0 1 1 9.14 17.08M19.13 2.25v5.25M16.5 4.88h5.25"></path></svg>
+  <span>Bell Plus</span>
+</a>
+
+<a href="./bell-minus" class="icon-card" title="bell-minus, remove alert, unsubscribe, notification, reminder">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.86 17.08A23.85 23.85 0 0 0 20.31 15.77A8.97 8.97 0 0 1 18 9.75V9A6 6 0 0 0 17.83 7.6M13.67 3.24A6 6 0 0 0 6 9V9.75A8.97 8.97 0 0 1 3.69 15.77C5.42 16.41 7.25 16.86 9.14 17.08M14.86 17.08A24.25 24.25 0 0 1 9.14 17.08M14.86 17.08A3 3 0 1 1 9.14 17.08M16.5 4.5h5.25"></path></svg>
+  <span>Bell Minus</span>
+</a>
+
+<a href="./bell-check" class="icon-card" title="bell-check, subscribed, read, notification, confirmed">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.86 17.08A23.85 23.85 0 0 0 20.31 15.77A8.97 8.97 0 0 1 18 9.75M13.97 3.33A6 6 0 0 0 6 9V9.75A8.97 8.97 0 0 1 3.69 15.77C5.42 16.41 7.25 16.86 9.14 17.08M14.86 17.08A24.25 24.25 0 0 1 9.14 17.08M14.86 17.08A3 3 0 1 1 9.14 17.08M16.63 4.92l1.75 1.75 3.5 -3.5"></path></svg>
+  <span>Bell Check</span>
+</a>
+
+<a href="./bell-snooze" class="icon-card" title="bell-snooze, sleep, do not disturb, pause, notification, quiet">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.86 17.08A23.85 23.85 0 0 0 20.31 15.77A8.97 8.97 0 0 1 18.04 10.6M13.97 3.33A6 6 0 0 0 6 9V9.75A8.97 8.97 0 0 1 3.69 15.77C5.42 16.41 7.25 16.86 9.14 17.08M14.86 17.08A24.25 24.25 0 0 1 9.14 17.08M14.86 17.08A3 3 0 1 1 9.14 17.08M16.875 2.25h4.5l-4.5 5.25h4.5"></path></svg>
+  <span>Bell Snooze</span>
+</a>
+
 <a href="./eye" class="icon-card" title="view, show, visible, watch, see, reveal, eye">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178zM15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
   <span>Eye</span>
@@ -358,9 +443,39 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Star</span>
 </a>
 
+<a href="./star-half" class="icon-card" title="star-half, rating, review, half, score, favorite">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.563.045.797.77.364 1.154l-4.22 3.737a.563.563 0 00-.172.527l1.283 5.376c.15.628-.548 1.13-1.066.77l-4.654-3.192a.563.563 0 00-.636 0l-4.654 3.192c-.518.36-1.216-.142-1.066-.77l1.283-5.376a.563.563 0 00-.172-.527l-4.22-3.737c-.433-.384-.199-1.11.364-1.154l5.518-.442a.563.563 0 00.475-.345L11.48 3.5zM12 3.15V17.35M9 8.73V19.51M6 9.16V13.47M6 19.42V20.86"></path></svg>
+  <span>Star Half</span>
+</a>
+
+<a href="./star-slash" class="icon-card" title="star-slash, unfavorite, remove rating, unstar, off">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.33 5.94L11.48 3.5A.56 .56 0 0 1 12.52 3.5L14.64 8.61A.56 .56 0 0 0 15.12 8.96L20.64 9.4C21.2 9.44 21.43 10.17 21 10.55L17.78 13.4M17.44 18.29L17.89 20.19C18.04 20.82 17.34 21.32 16.83 20.96L12.17 17.77A.56 .56 0 0 0 11.54 17.77L6.88 20.96C6.37 21.32 5.67 20.82 5.82 20.19L7.1 14.81A.56 .56 0 0 0 6.93 14.29L2.71 10.55C2.28 10.17 2.51 9.44 3.07 9.4L8.14 8.99M3 3l18 18"></path></svg>
+  <span>Star Slash</span>
+</a>
+
 <a href="./heart" class="icon-card" title="like, love, favorite, save, health, romance, heart">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"></path></svg>
   <span>Heart</span>
+</a>
+
+<a href="./heart-plus" class="icon-card" title="heart-plus, add favorite, like, wishlist, save, health">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12zM12 9.38v5.25M9.38 12h5.25"></path></svg>
+  <span>Heart Plus</span>
+</a>
+
+<a href="./heart-minus" class="icon-card" title="heart-minus, remove favorite, unlike, wishlist, unsave">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12zM9.38 12h5.25"></path></svg>
+  <span>Heart Minus</span>
+</a>
+
+<a href="./heart-broken" class="icon-card" title="heart-broken, breakup, sad, unlike, lost, emotion">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12zM12 6.483 9.75 9.75l4.5 2.25L12 15.75"></path></svg>
+  <span>Heart Broken</span>
+</a>
+
+<a href="./heart-slash" class="icon-card" title="heart-slash, unlike, remove favorite, dislike, off">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.79 14.4C20.06 12.66 21 10.58 21 8.25C21 5.77 18.9 3.75 16.31 3.75C14.38 3.75 12.72 4.88 12 6.48C11.34 5.01 9.89 3.94 8.16 3.77M4.3 5.14C3.49 5.95 3 7.05 3 8.25C3 15.47 12 20.25 12 20.25C12 20.25 14.12 19.13 16.3 17.14M3 3l18 18"></path></svg>
+  <span>Heart Slash</span>
 </a>
 
 <a href="./flag" class="icon-card" title="report, country, goal, mark, banner, finish, flag">
@@ -391,6 +506,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./container" class="icon-card" title="container, box, center, layout, design">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M18 8v8a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2h8a2 2 0 012 2ZM3 6 3 18M21 6 21 18"></path></svg>
   <span>Container</span>
+</a>
+
+<a href="./columns" class="icon-card" title="columns, layout, split, grid, three columns, view">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v18M15 3v18M3 21h18M3 3h18M3 3v18M21 3v18"></path></svg>
+  <span>Columns</span>
+</a>
+
+<a href="./rows" class="icon-card" title="rows, layout, split, grid, three rows, view">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18M3 15h18M3 21h18M3 3h18M3 3v18M21 3v18"></path></svg>
+  <span>Rows</span>
 </a>
 
 <a href="./grid" class="icon-card" title="layout, view, table, cells, pattern, grid">
@@ -438,6 +563,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Funnel</span>
 </a>
 
+<a href="./funnel-x-mark" class="icon-card" title="funnel-x-mark, clear filter, reset, remove filter, refine">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4H21L14 12V19L10 21V12L3 4ZM17.25 15.75l4.5 4.5M21.75 15.75l-4.5 4.5"></path></svg>
+  <span>Funnel X Mark</span>
+</a>
+
 <a href="./checkbox-unchecked" class="icon-card" title="checkbox, unchecked, unselected, empty, form, selection, checkbox-unchecked">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path></svg>
   <span>Checkbox Unchecked</span>
@@ -446,6 +576,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./checkbox-checked" class="icon-card" title="checkbox, checked, selected, tick, form, selection, checkbox-checked">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM7.5 12l3 3 6-6"></path></svg>
   <span>Checkbox Checked</span>
+</a>
+
+<a href="./checkbox-indeterminate" class="icon-card" title="checkbox-indeterminate, partial, mixed, some selected, form, input">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM8.25 12h7.5"></path></svg>
+  <span>Checkbox Indeterminate</span>
 </a>
 
 <a href="./radio-unchecked" class="icon-card" title="radio, unchecked, unselected, option, form, choice, radio-unchecked">
@@ -478,6 +613,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>List Numbered</span>
 </a>
 
+<a href="./list-bullet" class="icon-card" title="list-bullet, unordered list, bullets, items, menu, text">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 5.25a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0ZM4.5 5.25h.01M3.75 12a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0ZM4.5 12h.01M3.75 18.75a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0ZM4.5 18.75h.01M9.75 5.25H21M9.75 12h6.75M9.75 18.75H18"></path></svg>
+  <span>List Bullet</span>
+</a>
+
+<a href="./checklist" class="icon-card" title="checklist, todo, tasks, list, done, progress">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 5.25 9.75 9 5.25M3 16.5l2.25 2.25L9 14.25M12.75 7.5H21M12.75 16.5H21"></path></svg>
+  <span>Checklist</span>
+</a>
+
 <a href="./tree-view" class="icon-card" title="tree, hierarchy, nested, navigation, directory, structure, tree-view">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4a1 1 0 0 1 1 1v2.5a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-2.5a1 1 0 0 1 1 -1ZM13 10.5h7a1 1 0 0 1 1 1v2.5a1 1 0 0 1 -1 1h-7a1 1 0 0 1 -1 -1v-2.5a1 1 0 0 1 1 -1ZM13 18h7a1 1 0 0 1 1 1v2.5a1 1 0 0 1 -1 1h-7a1 1 0 0 1 -1 -1v-2.5a1 1 0 0 1 1 -1ZM6 7.5v12.75H12M6 12.75h6"></path></svg>
   <span>Tree View</span>
@@ -491,6 +636,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./progress-steps" class="icon-card" title="steps, stepper, progress, wizard, onboarding, workflow, progress-steps">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM9.75 12a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM17.25 12a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM6.75 12h3M14.25 12h3"></path></svg>
   <span>Progress Steps</span>
+</a>
+
+<a href="./loader" class="icon-card" title="loader, loading, spinner, wait, progress, processing">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 1 0 18M6.71 19.28h.01M3.44 14.78h.01M3.44 9.22h.01M6.71 4.72h.01"></path></svg>
+  <span>Loader</span>
 </a>
 
 <a href="./text-input" class="icon-card" title="input, text field, form, typing, caret, textbox, text-input">
@@ -523,6 +673,21 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>User Minus</span>
 </a>
 
+<a href="./user-check" class="icon-card" title="user-check, verified, approved, member, follow, account">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.75 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zM4 19.235v-.11a6.375 6.375 0 0112.75 0v.109A12.318 12.318 0 0110.374 21c-2.331 0-4.512-.645-6.374-1.766zM16.31 10.44l1.88 1.88 3.75 -3.75"></path></svg>
+  <span>User Check</span>
+</a>
+
+<a href="./user-x-mark" class="icon-card" title="user-x-mark, blocked, remove, reject, ban user, account">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.75 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zM4 19.235v-.11a6.375 6.375 0 0112.75 0v.109A12.318 12.318 0 0110.374 21c-2.331 0-4.512-.645-6.374-1.766zM17.38 8.38l4.25 4.25M21.63 8.38l-4.25 4.25"></path></svg>
+  <span>User X Mark</span>
+</a>
+
+<a href="./user-slash" class="icon-card" title="user-slash, blocked, no access, deactivated, ban user, account">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.67 4.28A3.75 3.75 0 0 1 15.75 6A3.75 3.75 0 0 1 13.72 9.33M19.34 20.19A17.93 17.93 0 0 1 12 21.75C9.32 21.75 6.78 21.17 4.5 20.12A7.5 7.5 0 0 1 11.89 12.74M3 3l18 18"></path></svg>
+  <span>User Slash</span>
+</a>
+
 <a href="./user-group" class="icon-card" title="people, team, community, audience, staff, members, user-group">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"></path></svg>
   <span>User Group</span>
@@ -531,6 +696,41 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./users" class="icon-card" title="people, team, community, public, clients, users">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"></path></svg>
   <span>Users</span>
+</a>
+
+<a href="./face-smile" class="icon-card" title="face-smile, happy, emoji, emotion, satisfied, reaction, feedback">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM9 8.625v1.5M15 8.625v1.5M7.875 13.875a5.25 4.125 0 0 0 8.25 0"></path></svg>
+  <span>Face Smile</span>
+</a>
+
+<a href="./face-frown" class="icon-card" title="face-frown, sad, emoji, emotion, unhappy, reaction, feedback">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM9 8.625v1.5M15 8.625v1.5M8.25 16.5a5.25 4.125 0 0 1 7.5 0"></path></svg>
+  <span>Face Frown</span>
+</a>
+
+<a href="./face-neutral" class="icon-card" title="face-neutral, meh, emoji, emotion, indifferent, reaction, feedback">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM9 8.625v1.5M15 8.625v1.5M9 15h4.5"></path></svg>
+  <span>Face Neutral</span>
+</a>
+
+<a href="./face-laugh" class="icon-card" title="face-laugh, grin, emoji, emotion, joy, reaction, feedback">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM7.5 9.75 9 8.25l1.5 1.5M13.5 9.75l1.5-1.5 1.5 1.5M7.875 13.5h8.25c-.6 2.55-2.1 3.9-4.125 3.9s-3.525-1.35-4.125-3.9Z"></path></svg>
+  <span>Face Laugh</span>
+</a>
+
+<a href="./face-wink" class="icon-card" title="face-wink, playful, emoji, emotion, joke, reaction">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM9 8.625v1.5M13.5 9.75h3M7.875 13.875a5.25 4.125 0 0 0 8.25 0"></path></svg>
+  <span>Face Wink</span>
+</a>
+
+<a href="./face-surprised" class="icon-card" title="face-surprised, shocked, wow, emoji, emotion, reaction">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM7.875 8.25h1.5M14.625 8.25h1.5M12 12h0a1.875 1.875 0 0 1 1.875 1.875v1.5a1.875 1.875 0 0 1 -1.875 1.875h-0a1.875 1.875 0 0 1 -1.875 -1.875v-1.5a1.875 1.875 0 0 1 1.875 -1.875Z"></path></svg>
+  <span>Face Surprised</span>
+</a>
+
+<a href="./face-angry" class="icon-card" title="face-angry, mad, upset, emoji, emotion, reaction">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 3h4.5a6.75 6.75 0 0 1 6.75 6.75v4.5a6.75 6.75 0 0 1 -6.75 6.75h-4.5a6.75 6.75 0 0 1 -6.75 -6.75v-4.5a6.75 6.75 0 0 1 6.75 -6.75ZM7.5 7.875l3 2.25M16.5 7.875l-3 2.25M8.25 15.75h7.5"></path></svg>
+  <span>Face Angry</span>
 </a>
 
 <a href="./lock-closed" class="icon-card" title="secure, password, private, protect, auth, login, lock-closed">
@@ -548,6 +748,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Key</span>
 </a>
 
+<a href="./password" class="icon-card" title="password, pin, passcode, login, security, credentials, input">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.75h15a2.25 2.25 0 0 1 2.25 2.25v6a2.25 2.25 0 0 1 -2.25 2.25h-15a2.25 2.25 0 0 1 -2.25 -2.25v-6a2.25 2.25 0 0 1 2.25 -2.25ZM6.75 12h.01M10.5 12h.01M14.25 12h.01M17.25 10.5v3"></path></svg>
+  <span>Password</span>
+</a>
+
+<a href="./shield" class="icon-card" title="shield, security, protection, safe, privacy, defense">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.714A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285ZM12 8.1A5.02 5.02 0 0 1 8.47 9.48A5.04 5.04 0 0 0 8.22 11.05C8.22 13.4 9.83 15.38 12 15.94C14.17 15.38 15.78 13.4 15.78 11.05C15.78 10.5 15.69 9.98 15.53 9.48L15.46 9.48C14.12 9.48 12.9 8.96 12 8.1Z"></path></svg>
+  <span>Shield</span>
+</a>
+
 <a href="./shield-check" class="icon-card" title="secure, safe, verified, protected, antivirus, shield-check">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 12l2.5 2.5 5-5M12 2.714A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"></path></svg>
   <span>Shield Check</span>
@@ -556,6 +766,26 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./shield-exclamation" class="icon-card" title="danger, warning, security, risk, unsecured, shield-exclamation">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v3.75M12 15.75h.008v.008H12v-.008zM12 2.714A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"></path></svg>
   <span>Shield Exclamation</span>
+</a>
+
+<a href="./shield-plus" class="icon-card" title="shield-plus, add protection, security, medical, insurance">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.714A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285ZM12 9v6M9 12h6"></path></svg>
+  <span>Shield Plus</span>
+</a>
+
+<a href="./shield-minus" class="icon-card" title="shield-minus, remove protection, security, reduce, privacy">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.714A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285ZM9 12h6"></path></svg>
+  <span>Shield Minus</span>
+</a>
+
+<a href="./shield-x-mark" class="icon-card" title="shield-x-mark, unprotected, blocked, threat, security">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.714A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285ZM9.75 9.75l4.5 4.5M14.25 9.75l-4.5 4.5"></path></svg>
+  <span>Shield X Mark</span>
+</a>
+
+<a href="./shield-slash" class="icon-card" title="shield-slash, disabled protection, insecure, security off, vulnerable">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.66 15.27C20.52 13.62 21 11.74 21 9.75C21 8.44 20.79 7.18 20.4 6H20.25C17.05 6 14.15 4.75 12 2.71A11.96 11.96 0 0 1 9.12 4.74M5.08 5.93A11.96 11.96 0 0 1 3.6 6A11.99 11.99 0 0 0 3 9.75C3 15.34 6.82 20.04 12 21.37C14.09 20.84 15.95 19.75 17.44 18.28M3 3l18 18"></path></svg>
+  <span>Shield Slash</span>
 </a>
 
 <a href="./hand-thumb-up" class="icon-card" title="like, approve, good, yes, agree, vote, hand-thumb-up">
@@ -588,6 +818,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Fingerprint</span>
 </a>
 
+<a href="./scan-face" class="icon-card" title="scan-face, face id, biometric, recognition, authentication, unlock">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5V5.25A2.25 2.25 0 0 1 5.25 3H7.5M16.5 3h2.25A2.25 2.25 0 0 1 21 5.25V7.5M21 16.5v2.25A2.25 2.25 0 0 1 18.75 21H16.5M7.5 21H5.25A2.25 2.25 0 0 1 3 18.75V16.5M2.25 12h19.5M9.375 7.125v1.125M14.625 7.125v1.125M8.25 15.75a5.25 3.75 0 0 0 7.5 0"></path></svg>
+  <span>Scan Face</span>
+</a>
+
 <a href="./identification-card" class="icon-card" title="identification card, id card, identity document, employee badge, member credentials, verification document, identification-card">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.25h9a2.25 2.25 0 0 1 2.25 2.25v15a2.25 2.25 0 0 1-2.25 2.25h-9a2.25 2.25 0 0 1-2.25-2.25v-15A2.25 2.25 0 0 1 7.5 2.25ZM10.5 5.25h3M10.75 9.75a1.25 1.25 0 1 0 2.5 0 1.25 1.25 0 1 0-2.5 0ZM8.25 16.5c0-1.65 1.68-3 3.75-3s3.75 1.35 3.75 3M10.5 18.75h3"></path></svg>
   <span>Identification Card</span>
@@ -603,6 +838,31 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Envelope Open</span>
 </a>
 
+<a href="./envelope-plus" class="icon-card" title="envelope-plus, compose, new email, invite, message, mail">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.75 6.75V14.97M13.24 19.5H4.5A2.25 2.25 0 0 1 2.25 17.25V6.75M21.75 6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75M21.75 6.75V6.99A2.25 2.25 0 0 1 20.68 8.91L13.18 13.52A2.25 2.25 0 0 1 10.82 13.52L3.32 8.91A2.25 2.25 0 0 1 2.25 6.99V6.75M18.75 15.75v5.25M16.13 18.38h5.25"></path></svg>
+  <span>Envelope Plus</span>
+</a>
+
+<a href="./envelope-minus" class="icon-card" title="envelope-minus, remove email, unsubscribe, message, mail">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.75 6.75V14.17M14 19.5H4.5A2.25 2.25 0 0 1 2.25 17.25V6.75M21.75 6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75M21.75 6.75V6.99A2.25 2.25 0 0 1 20.68 8.91L13.18 13.52A2.25 2.25 0 0 1 10.82 13.52L3.32 8.91A2.25 2.25 0 0 1 2.25 6.99V6.75M16.13 17.25h5.25"></path></svg>
+  <span>Envelope Minus</span>
+</a>
+
+<a href="./envelope-check" class="icon-card" title="envelope-check, email sent, verified, delivered, message, mail">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.75 6.75V13.47M12.79 19.5H4.5A2.25 2.25 0 0 1 2.25 17.25V6.75M21.75 6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75M21.75 6.75V6.99A2.25 2.25 0 0 1 20.68 8.91L13.18 13.52A2.25 2.25 0 0 1 10.82 13.52L3.32 8.91A2.25 2.25 0 0 1 2.25 6.99V6.75M15.75 18.57l2 2 4 -4"></path></svg>
+  <span>Envelope Check</span>
+</a>
+
+<a href="./envelope-x-mark" class="icon-card" title="envelope-x-mark, email failed, bounced, unsubscribe, message, mail">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.75 6.75V13.42M14.17 19.5H4.5A2.25 2.25 0 0 1 2.25 17.25V6.75M21.75 6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75M21.75 6.75V6.99A2.25 2.25 0 0 1 20.68 8.91L13.18 13.52A2.25 2.25 0 0 1 10.82 13.52L3.32 8.91A2.25 2.25 0 0 1 2.25 6.99V6.75M16.88 16.5l4.5 4.5M21.38 16.5l-4.5 4.5"></path></svg>
+  <span>Envelope X Mark</span>
+</a>
+
+<a href="./reply" class="icon-card" title="reply, respond, answer, email, message, return">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 4.5 3 11.25l7.5 6.75v-4.5c4.5 0 8.25 1.5 10.5 6 0-6.75-3.75-11.25-10.5-11.25V4.5Z"></path></svg>
+  <span>Reply</span>
+</a>
+
 <a href="./chat-bubble-left" class="icon-card" title="message, comment, talk, text, sms, feedback, dialog, chat-bubble-left">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 8.25h9m-9 3H12M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"></path></svg>
   <span>Chat Bubble Left</span>
@@ -611,6 +871,26 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./chat-bubble-left-ellipsis" class="icon-card" title="message, comment, typing, waiting, loading, chat-bubble-left-ellipsis">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9.75h0M12 9.75h0M17 9.75h0M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"></path></svg>
   <span>Chat Bubble Left Ellipsis</span>
+</a>
+
+<a href="./chat-bubble-left-plus" class="icon-card" title="chat-bubble-left-plus, new message, start chat, comment, add reply">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018zM12 6.75v6M9 9.75h6"></path></svg>
+  <span>Chat Bubble Left Plus</span>
+</a>
+
+<a href="./chat-bubble-left-check" class="icon-card" title="chat-bubble-left-check, resolved, answered, comment, message, approved">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018zM8.5 9.88l2.5 2.5 5 -5"></path></svg>
+  <span>Chat Bubble Left Check</span>
+</a>
+
+<a href="./chat-bubble-left-x-mark" class="icon-card" title="chat-bubble-left-x-mark, end chat, delete comment, message, dismiss">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018zM9.75 7.5l4.5 4.5M14.25 7.5l-4.5 4.5"></path></svg>
+  <span>Chat Bubble Left X Mark</span>
+</a>
+
+<a href="./chat-bubble-left-question-mark" class="icon-card" title="chat-bubble-left-question-mark, faq, help, ask, support, inquiry">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018zM9.75 7.75a2.25 2.25 0 1 1 3.375 1.95C12.375 10.125 12 10.5 12 11.125M12 13.75h.01"></path></svg>
+  <span>Chat Bubble Left Question Mark</span>
 </a>
 
 <a href="./chat-bubble-right" class="icon-card" title="message, comment, talk, reply, response, chat-bubble-right">
@@ -629,18 +909,38 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 </a>
 
 <a href="./phone" class="icon-card" title="call, contact, mobile, telephone, support, dial, hotline, phone">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.98 20.3C16.85 23.43 12.44 21.2 7.62 16.38C2.8 11.56 .57 7.15 3.7 4.02L4.91 2.81A1.92 1.92 0 0 1 7.62 2.81L9.43 4.62A1.92 1.92 0 0 1 9.73 7.03L8.62 8.57A1.53 1.53 0 0 0 8.62 10.38A22.17 22.17 0 0 0 13.62 15.38A1.53 1.53 0 0 0 15.43 15.38L16.97 14.27A1.92 1.92 0 0 1 19.38 14.57L21.19 16.38A1.92 1.92 0 0 1 21.19 19.09L19.98 20.3Z"></path></svg>
   <span>Phone</span>
 </a>
 
 <a href="./phone-incoming" class="icon-card" title="phone-incoming, incoming call, receive call, answer, phone">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.25 9.75v-4.5m0 4.5h4.5m-4.5 0l6-6m-3 18c-8.284 0-15-6.716-15-15V4.5A2.25 2.25 0 014.5 2.25h1.372c.516 0 .966.351 1.091.852l1.106 4.423c.11.44-.055.902-.417 1.173l-1.293.97a1.062 1.062 0 00-.38 1.21 12.035 12.035 0 007.143 7.143c.441.162.928-.004 1.21-.38l.97-1.293a1.125 1.125 0 011.173-.417l4.423 1.106c.5.125.852.575.852 1.091V19.5a2.25 2.25 0 01-2.25 2.25h-2.25z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.25 9.75v-4.5M14.25 9.75h4.5M14.25 9.75l6-6M19.98 20.3C16.85 23.43 12.44 21.2 7.62 16.38C2.8 11.56 .57 7.15 3.7 4.02L4.91 2.81A1.92 1.92 0 0 1 7.62 2.81L9.43 4.62A1.92 1.92 0 0 1 9.73 7.03L8.62 8.57A1.53 1.53 0 0 0 8.62 10.38A22.17 22.17 0 0 0 13.62 15.38A1.53 1.53 0 0 0 15.43 15.38L16.97 14.27A1.92 1.92 0 0 1 19.38 14.57L21.19 16.38A1.92 1.92 0 0 1 21.19 19.09L19.98 20.3Z"></path></svg>
   <span>Phone Incoming</span>
 </a>
 
+<a href="./phone-outgoing" class="icon-card" title="phone-outgoing, call, dial, outbound, telephone, contact">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.25 9.75l6-6M15.75 3.75h4.5v4.5M19.98 20.3C16.85 23.43 12.44 21.2 7.62 16.38C2.8 11.56 .57 7.15 3.7 4.02L4.91 2.81A1.92 1.92 0 0 1 7.62 2.81L9.43 4.62A1.92 1.92 0 0 1 9.73 7.03L8.62 8.57A1.53 1.53 0 0 0 8.62 10.38A22.17 22.17 0 0 0 13.62 15.38A1.53 1.53 0 0 0 15.43 15.38L16.97 14.27A1.92 1.92 0 0 1 19.38 14.57L21.19 16.38A1.92 1.92 0 0 1 21.19 19.09L19.98 20.3Z"></path></svg>
+  <span>Phone Outgoing</span>
+</a>
+
 <a href="./phone-x-mark" class="icon-card" title="reject call, decline call, end call, hang up, phone, phone-x-mark">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3l6 6m0-6-6 6M17.25 21.75c-8.284 0-15-6.716-15-15V4.5A2.25 2.25 0 014.5 2.25h1.372c.516 0 .966.351 1.091.852l1.106 4.423c.11.44-.055.902-.417 1.173l-1.293.97a1.062 1.062 0 00-.38 1.21 12.035 12.035 0 007.143 7.143c.441.162.928-.004 1.21-.38l.97-1.293a1.125 1.125 0 011.173-.417l4.423 1.106c.5.125.852.575.852 1.091V19.5a2.25 2.25 0 01-2.25 2.25h-2.25z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3l6 6M21 3l-6 6M19.98 20.3C16.85 23.43 12.44 21.2 7.62 16.38C2.8 11.56 .57 7.15 3.7 4.02L4.91 2.81A1.92 1.92 0 0 1 7.62 2.81L9.43 4.62A1.92 1.92 0 0 1 9.73 7.03L8.62 8.57A1.53 1.53 0 0 0 8.62 10.38A22.17 22.17 0 0 0 13.62 15.38A1.53 1.53 0 0 0 15.43 15.38L16.97 14.27A1.92 1.92 0 0 1 19.38 14.57L21.19 16.38A1.92 1.92 0 0 1 21.19 19.09L19.98 20.3Z"></path></svg>
   <span>Phone X Mark</span>
+</a>
+
+<a href="./phone-slash" class="icon-card" title="phone-slash, mute call, no calls, hang up, unavailable, telephone">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.27 15.12A22.17 22.17 0 0 0 13.62 15.38A1.53 1.53 0 0 0 15.43 15.38L16.97 14.27A1.92 1.92 0 0 1 19.38 14.57L21.19 16.38A1.92 1.92 0 0 1 21.19 19.09L19.98 20.3C17.35 22.93 13.82 21.78 9.9 18.48M7.2 15.95C2.67 11.3 .66 7.06 3.7 4.02L4.91 2.81A1.92 1.92 0 0 1 7.62 2.81L9.43 4.62A1.92 1.92 0 0 1 9.73 7.03L8.62 8.57A1.53 1.53 0 0 0 8.62 10.38A22.17 22.17 0 0 0 10.5 12.65M21 3 3 21"></path></svg>
+  <span>Phone Slash</span>
+</a>
+
+<a href="./address-book" class="icon-card" title="address-book, contacts, directory, people, phonebook, address">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.25h10.5a2.25 2.25 0 0 1 2.25 2.25v15a2.25 2.25 0 0 1 -2.25 2.25h-10.5a2.25 2.25 0 0 1 -2.25 -2.25v-15a2.25 2.25 0 0 1 2.25 -2.25ZM3 7.5h4.5M3 12h4.5M3 16.5h4.5M11.5 8.25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0ZM10.125 16.5c0-1.8 1.5-3 3.375-3s3.375 1.2 3.375 3"></path></svg>
+  <span>Address Book</span>
+</a>
+
+<a href="./broadcast" class="icon-card" title="broadcast, live, stream, signal, radio, podcast, transmit">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10.5 7.5 21M12 10.5 16.5 21M9.45 16.5h5.1M12 7.5h.01M7.875 10.5a5.1 5.1 0 0 1 0-6M16.125 4.5a5.1 5.1 0 0 1 0 6M4.5 12.75a9.6 9.6 0 0 1 0-10.5M19.5 2.25a9.6 9.6 0 0 1 0 10.5"></path></svg>
+  <span>Broadcast</span>
 </a>
 
 <a href="./paper-airplane" class="icon-card" title="send, message, submit, mail, outgoing, paper plane, paper-airplane">
@@ -703,9 +1003,34 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Stop Circle</span>
 </a>
 
+<a href="./skip-back" class="icon-card" title="skip-back, previous, track, media, start, player">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.75 5.25v13.5L8.25 12l10.5-6.75ZM5.25 5.25v13.5"></path></svg>
+  <span>Skip Back</span>
+</a>
+
+<a href="./skip-forward" class="icon-card" title="skip-forward, next, track, media, end, player">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 5.25v13.5L15.75 12 5.25 5.25ZM18.75 5.25v13.5"></path></svg>
+  <span>Skip Forward</span>
+</a>
+
+<a href="./rewind" class="icon-card" title="rewind, backward, media, player, seek, back">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 6.75 15 12l5.25 5.25M12.75 5.25v13.5L3 12l9.75-6.75Z"></path></svg>
+  <span>Rewind</span>
+</a>
+
+<a href="./fast-forward" class="icon-card" title="fast-forward, media, player, seek, speed, skip">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 6.75 9 12l-5.25 5.25M11.25 5.25v13.5L21 12l-9.75-6.75Z"></path></svg>
+  <span>Fast Forward</span>
+</a>
+
 <a href="./speaker-wave" class="icon-card" title="sound, volume, audio, noise, listen, speaker-wave">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"></path></svg>
   <span>Speaker Wave</span>
+</a>
+
+<a href="./speaker-low" class="icon-card" title="speaker-low, volume down, quiet, sound, audio, one wave">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"></path></svg>
+  <span>Speaker Low</span>
 </a>
 
 <a href="./speaker-x-mark" class="icon-card" title="mute, silent, audio, off, quiet, speaker-x-mark">
@@ -728,9 +1053,24 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Video Camera</span>
 </a>
 
+<a href="./video-camera-slash" class="icon-card" title="video-camera-slash, camera off, stop video, meeting, no recording">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.75 10.5L20.47 5.78A.75 .75 0 0 1 21.75 6.31V17.37M4.4 5.25A2.25 2.25 0 0 0 2.25 7.5V16.5A2.25 2.25 0 0 0 4.5 18.75H13.5A2.25 2.25 0 0 0 15.75 16.6M15.75 11.37V7.5A2.25 2.25 0 0 0 13.5 5.25H9.63M3 3l18 18"></path></svg>
+  <span>Video Camera Slash</span>
+</a>
+
+<a href="./film" class="icon-card" title="film, movie, cinema, video, reel, entertainment">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h9.75M12 3a9 9 0 0 1 6.364 15.364M12 7h.01M16.76 10.45h.01M14.94 16.05h.01M9.06 16.05h.01M7.24 10.45h.01M12 12h.01"></path></svg>
+  <span>Film</span>
+</a>
+
 <a href="./camera" class="icon-card" title="photo, picture, image, capture, snapshot, camera">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316zM16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"></path></svg>
   <span>Camera</span>
+</a>
+
+<a href="./camera-slash" class="icon-card" title="camera-slash, no photos, camera off, disabled, privacy">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.07 6.92A2.31 2.31 0 0 1 5.19 7.23C4.81 7.28 4.43 7.34 4.05 7.41C3 7.58 2.25 8.51 2.25 9.57V18A2.25 2.25 0 0 0 4.5 20.25H19.4M21.75 17.37V9.57C21.75 8.51 21 7.58 19.95 7.4A47.87 47.87 0 0 0 18.81 7.23A2.31 2.31 0 0 1 17.17 6.17L16.35 4.86A2.19 2.19 0 0 0 14.62 3.82A48.77 48.77 0 0 0 9.38 3.82A2.19 2.19 0 0 0 8.47 4.08M15.13 15.98A4.5 4.5 0 0 1 7.5 12.75A4.5 4.5 0 0 1 8.77 9.62M12.69 8.3A4.5 4.5 0 0 1 16.45 12.06M3 3l18 18"></path></svg>
+  <span>Camera Slash</span>
 </a>
 
 <a href="./photo" class="icon-card" title="image, picture, gallery, media, landscape, photo, senangwebs, lightbox, sw-gallery">
@@ -768,14 +1108,44 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Shuffle</span>
 </a>
 
+<a href="./repeat" class="icon-card" title="repeat, loop, replay, cycle, media, playlist">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 18a6 6 0 0 1 0-12h6M10.5 3l3 3-3 3M16.5 6a6 6 0 0 1 0 12h-6M13.5 21l-3-3 3-3"></path></svg>
+  <span>Repeat</span>
+</a>
+
+<a href="./repeat-once" class="icon-card" title="repeat-once, repeat one, loop, single, track, media">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.25 6.375A6.375 6.375 0 0 1 16.5 18.75h-9A6.375 6.375 0 0 1 7.5 6h5.25M10.125 3l3 3-3 3M13.5 11.625l1.5-.75v4.5"></path></svg>
+  <span>Repeat Once</span>
+</a>
+
 <a href="./code" class="icon-card" title="coding, programming, developer, syntax, script, dev, code">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.25 6.75L22.5 12l-5.25 5.25M6.75 17.25L1.5 12l5.25-5.25M14.25 3.75l-4.5 16.5"></path></svg>
   <span>Code</span>
 </a>
 
+<a href="./braces" class="icon-card" title="braces, json, code, object, curly brackets, developer">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.75h-.75A2.25 2.25 0 0 0 6 6v3.75A2.25 2.25 0 0 1 3.75 12 2.25 2.25 0 0 1 6 14.25V18a2.25 2.25 0 0 0 2.25 2.25H9M15 3.75h.75A2.25 2.25 0 0 1 18 6v3.75A2.25 2.25 0 0 0 20.25 12 2.25 2.25 0 0 0 18 14.25V18a2.25 2.25 0 0 1-2.25 2.25H15M10.125 12h.01M13.875 12h.01"></path></svg>
+  <span>Braces</span>
+</a>
+
 <a href="./console" class="icon-card" title="terminal, cli, command, prompt, system, admin, console">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 6A2.25 2.25 0 014.5 3.75h15A2.25 2.25 0 0121.75 6v12a2.25 2.25 0 01-2.25 2.25h-15A2.25 2.25 0 012.25 18V6zM7 9l3 3-3 3M12 15h5"></path></svg>
   <span>Console</span>
+</a>
+
+<a href="./git-branch" class="icon-card" title="git-branch, version control, repository, fork, source code, developer">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 5.25a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM3.75 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM15.75 5.25a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM6 7.5v9M18 7.5V9a3 3 0 0 1-3 3H9a3 3 0 0 0-3 3"></path></svg>
+  <span>Git Branch</span>
+</a>
+
+<a href="./git-merge" class="icon-card" title="git-merge, version control, repository, combine, source code, developer">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 5.25a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM3.75 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM15.75 14.25a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM6 7.5v9M6 7.5a6.75 6.75 0 0 0 6.75 6.75h3"></path></svg>
+  <span>Git Merge</span>
+</a>
+
+<a href="./git-pull-request" class="icon-card" title="git-pull-request, version control, repository, code review, contribute, developer">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 5.25a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM3.75 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM15.75 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM6 7.5v9M18 16.5v-3a3.75 3.75 0 0 0-3.75-3.75h-4.5M12.375 7.125 9.75 9.75l2.625 2.625"></path></svg>
+  <span>Git Pull Request</span>
 </a>
 
 <a href="./regex" class="icon-card" title="regex, regular expression, pattern matching, advanced search, text pattern, validation rule">
@@ -813,6 +1183,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Computer Desktop</span>
 </a>
 
+<a href="./television" class="icon-card" title="television, tv, smart tv, flat screen, display, streaming, entertainment">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 4.5h16.5a1.5 1.5 0 0 1 1.5 1.5v10.5a1.5 1.5 0 0 1-1.5 1.5H3.75a1.5 1.5 0 0 1-1.5-1.5V6a1.5 1.5 0 0 1 1.5-1.5ZM5.625 18 4.5 20.25M18.375 18l1.125 2.25M6 10.5 8.25 8.25M6 14.25l6-6"></path></svg>
+  <span>Television</span>
+</a>
+
+<a href="./television-retro" class="icon-card" title="television-retro, tv, old tv, vintage, classic, crt, broadcast">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 4.5h13.5a3 3 0 0 1 3 3v6.75a3 3 0 0 1 -3 3h-13.5a3 3 0 0 1 -3 -3v-6.75a3 3 0 0 1 3 -3ZM7.5 17.25 6 21M16.5 17.25 18 21M15.75 4.5v12.75M18.75 9h.01M18.75 12.75h.01"></path></svg>
+  <span>Television Retro</span>
+</a>
+
 <a href="./device-phone-mobile" class="icon-card" title="iphone, smartphone, cell, screen, app, device-phone-mobile, senangwebs, sw-roll">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"></path></svg>
   <span>Device Phone Mobile</span>
@@ -831,6 +1211,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./device-fold" class="icon-card" title="device-fold, fold, folded, foldable, folding phone, smartphone, hinge, mobile, device">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 3H16.5a2.25 2.25 0 01 2.25 2.25v13.5A2.25 2.25 0 01 16.5 21H5.25V3ZM16 5.75h0"></path></svg>
   <span>Device Fold</span>
+</a>
+
+<a href="./smartwatch" class="icon-card" title="smartwatch, watch, wearable, time, fitness, device">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.625 5.625h4.5a4.125 4.125 0 0 1 4.125 4.125v4.5a4.125 4.125 0 0 1 -4.125 4.125h-4.5a4.125 4.125 0 0 1 -4.125 -4.125v-4.5a4.125 4.125 0 0 1 4.125 -4.125ZM7.875 2.25h6M7.875 21.75h6M20.25 10.5v3M10.875 9.375V12l-1.875 1.5"></path></svg>
+  <span>Smartwatch</span>
 </a>
 
 <a href="./keyboard" class="icon-card" title="keyboard, typing, input, shortcuts, hotkeys, keys">
@@ -878,6 +1263,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Battery 100</span>
 </a>
 
+<a href="./battery-charging" class="icon-card" title="battery-charging, power, charge, energy, plugged in, device">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10.5H21.38C22 10.5 22.5 11 22.5 11.63V13.88C22.5 14.5 22 15 21.38 15H21M6.9 7.5H3.75A2.25 2.25 0 0 0 1.5 9.75V15.75A2.25 2.25 0 0 0 3.75 18H6.9M15.6 18H18.75A2.25 2.25 0 0 0 21 15.75V9.75A2.25 2.25 0 0 0 18.75 7.5H15.6M12.75 7.5 9 12.75h4.5L9.75 18"></path></svg>
+  <span>Battery Charging</span>
+</a>
+
+<a href="./battery-exclamation" class="icon-card" title="battery-exclamation, battery warning, low power, critical, alert, device">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10.5H21.38C22 10.5 22.5 11 22.5 11.63V13.88C22.5 14.5 22 15 21.38 15H21M8.1 7.5H3.75A2.25 2.25 0 0 0 1.5 9.75V15.75A2.25 2.25 0 0 0 3.75 18H8.1M14.4 18H18.75A2.25 2.25 0 0 0 21 15.75V9.75A2.25 2.25 0 0 0 18.75 7.5H14.4M11.25 7.5v6M11.25 18h.01"></path></svg>
+  <span>Battery Exclamation</span>
+</a>
+
 <a href="./qr-code" class="icon-card" title="scan, code, link, barcode, reader, qr-code">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h3a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-3a1 1 0 011-1zM17 3h3a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-3a1 1 0 011-1zM4 16h3a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-3a1 1 0 011-1zM20 16h-2a2 2 0 00-2 2v2M12 8v2a2 2 0 01-2 2H8M4 12h0M12 4h0M16 12h5M12 21v-5"></path></svg>
   <span>Qr Code</span>
@@ -891,6 +1286,21 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./wifi-slash" class="icon-card" title="offline, disconnected, no internet, network, signal, wifi off, wifi-slash">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 7.5a11.25 11.25 0 0 1 1.4-1.25M7.4 4.55A11.25 11.25 0 0 1 19.5 7.5M5.25 10.5a7.5 7.5 0 0 1 1.5-1.15M10.5 7.98a7.5 7.5 0 0 1 6 2.52M8.25 13.5a3.75 3.75 0 0 1 2.75-1.08M11 16.5a1.125 1.125 0 1 0 0 2.25 1.125 1.125 0 0 0 0-2.25zM3 3l18 18"></path></svg>
   <span>Wifi Slash</span>
+</a>
+
+<a href="./signal" class="icon-card" title="signal, network, reception, cellular, strength, bars">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 15h0.75a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1 -1.5 1.5h-0.75a1.5 1.5 0 0 1 -1.5 -1.5v-3a1.5 1.5 0 0 1 1.5 -1.5ZM11.625 9h0.75a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1 -1.5 1.5h-0.75a1.5 1.5 0 0 1 -1.5 -1.5v-9a1.5 1.5 0 0 1 1.5 -1.5ZM19.5 3h0.75a1.5 1.5 0 0 1 1.5 1.5v15a1.5 1.5 0 0 1 -1.5 1.5h-0.75a1.5 1.5 0 0 1 -1.5 -1.5v-15a1.5 1.5 0 0 1 1.5 -1.5Z"></path></svg>
+  <span>Signal</span>
+</a>
+
+<a href="./signal-slash" class="icon-card" title="signal-slash, no signal, no reception, offline, disconnected, network">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 15H4.5A1.5 1.5 0 0 1 6 16.5V19.5A1.5 1.5 0 0 1 4.5 21H3.75A1.5 1.5 0 0 1 2.25 19.5V16.5A1.5 1.5 0 0 1 3.75 15ZM13.88 14.72V19.5A1.5 1.5 0 0 1 12.38 21H11.63A1.5 1.5 0 0 1 10.13 19.5V10.97M18 13.62V4.5A1.5 1.5 0 0 1 19.5 3H20.25A1.5 1.5 0 0 1 21.75 4.5V17.37M20.15 21H19.5A1.5 1.5 0 0 1 18 19.5V18.85M3 3l18 18"></path></svg>
+  <span>Signal Slash</span>
+</a>
+
+<a href="./satellite-dish" class="icon-card" title="satellite-dish, antenna, receiver, communication, broadcast, space">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7.5a8.75 8.75 0 0 0 12 12L4.5 7.5ZM10.5 13.5l3.75-3.75M14.25 6A3.75 3.75 0 0 1 18 9.75M14.25 2.25a7.5 7.5 0 0 1 7.5 7.5"></path></svg>
+  <span>Satellite Dish</span>
 </a>
 
 <a href="./vr" class="icon-card" title="virtual reality, glasses, game, headset, metaverse, vr">
@@ -916,6 +1326,21 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./server-rack" class="icon-card" title="server, hosting, infrastructure, backend, rack, deployment, server-rack">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h15a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1 -1.5 1.5h-15a1.5 1.5 0 0 1 -1.5 -1.5v-4.5a1.5 1.5 0 0 1 1.5 -1.5ZM4.5 13.5h15a1.5 1.5 0 0 1 1.5 1.5v4.5a1.5 1.5 0 0 1 -1.5 1.5h-15a1.5 1.5 0 0 1 -1.5 -1.5v-4.5a1.5 1.5 0 0 1 1.5 -1.5ZM6.75 6.75h.01M6.75 17.25h.01M11.25 6.75H18M11.25 17.25H18"></path></svg>
   <span>Server Rack</span>
+</a>
+
+<a href="./database" class="icon-card" title="database, storage, data, sql, server, backend">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 5.25a8.25 2.25 0 1 0 16.5 0a8.25 2.25 0 1 0-16.5 0ZM3.75 5.25V9a8.25 2.25 0 0 0 16.5 0V5.25M3.75 12.75v1.125a8.25 2.25 0 0 0 16.5 0V12.75M3.75 17.625V18.75a8.25 2.25 0 0 0 16.5 0v-1.125"></path></svg>
+  <span>Database</span>
+</a>
+
+<a href="./hard-drive" class="icon-card" title="hard-drive, disk, storage, hdd, ssd, drive">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 2.25h10.5a2.25 2.25 0 0 1 2.25 2.25v15a2.25 2.25 0 0 1 -2.25 2.25h-10.5a2.25 2.25 0 0 1 -2.25 -2.25v-15a2.25 2.25 0 0 1 2.25 -2.25ZM8.25 9.375a3.75 3.75 0 1 0 7.5 0a3.75 3.75 0 1 0 -7.5 0ZM12 9.375 8.25 17.25h1.5M15.75 17.625h.01"></path></svg>
+  <span>Hard Drive</span>
+</a>
+
+<a href="./sitemap" class="icon-card" title="sitemap, hierarchy, structure, organization, tree, navigation">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 2.25h4.5a2.25 2.25 0 0 1 2.25 2.25v0.75a2.25 2.25 0 0 1 -2.25 2.25h-4.5a2.25 2.25 0 0 1 -2.25 -2.25v-0.75a2.25 2.25 0 0 1 2.25 -2.25ZM2.25 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM9.75 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM17.25 18.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM12 7.5v9M4.5 16.5v-1.5a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v1.5"></path></svg>
+  <span>Sitemap</span>
 </a>
 
 <a href="./plug" class="icon-card" title="plug, connect integration, connector, power cable, socket, hardware">
@@ -948,6 +1373,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Bluetooth</span>
 </a>
 
+<a href="./bluetooth-slash" class="icon-card" title="bluetooth-slash, bluetooth off, disconnected, wireless, unpaired">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.66 17.51L12 21V12.85M12 7.62V3L18 7.5L14.94 10.56M12.33 13.17L7.5 18M3 3l18 18"></path></svg>
+  <span>Bluetooth Slash</span>
+</a>
+
 <a href="./usb" class="icon-card" title="usb, usb device, wired connection, peripheral connection, data port, usb settings">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.75 19.5a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM12 17.25v-15M9.75 4.5 12 2.25l2.25 2.25M12 13.5H8.25a3 3 0 0 1-3-3V9M3 6.75a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM12 10.5h3.75a3 3 0 0 0 3-3v-.75M17.625 3.75h2.25a0.375 0.375 0 0 1 0.375 0.375v2.25a0.375 0.375 0 0 1 -0.375 0.375h-2.25a0.375 0.375 0 0 1 -0.375 -0.375v-2.25a0.375 0.375 0 0 1 0.375 -0.375Z"></path></svg>
   <span>USB</span>
@@ -961,6 +1391,51 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./document-text" class="icon-card" title="file, paper, page, content, article, document-text">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"></path></svg>
   <span>Document Text</span>
+</a>
+
+<a href="./document-plus" class="icon-card" title="document-plus, add file, new document, create, page, upload">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.74V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 12.74V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H14.97M18.75 15.75v6M15.75 18.75h6"></path></svg>
+  <span>Document Plus</span>
+</a>
+
+<a href="./document-check" class="icon-card" title="document-check, approved file, verified, complete, page, signed">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.25V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 14.48V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H13.77M15.13 18.73l2.25 2.25 4.5 -4.5"></path></svg>
+  <span>Document Check</span>
+</a>
+
+<a href="./document-minus" class="icon-card" title="document-minus, remove file, delete page, exclude, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.25V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 16.4V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H13.62M15.75 19.5h6"></path></svg>
+  <span>Document Minus</span>
+</a>
+
+<a href="./document-x-mark" class="icon-card" title="document-x-mark, rejected file, invalid, delete, error, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.04V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 14.04V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H13.87M16.88 16.5l4.5 4.5M21.38 16.5l-4.5 4.5"></path></svg>
+  <span>Document X Mark</span>
+</a>
+
+<a href="./document-arrow-up" class="icon-card" title="document-arrow-up, upload file, import, submit, send, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 11.99V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 11.99V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H15.65M18.75 21.75v-6.75M16.5 17.25l2.25 -2.25 2.25 2.25"></path></svg>
+  <span>Document Arrow Up</span>
+</a>
+
+<a href="./document-arrow-down" class="icon-card" title="document-arrow-down, download file, export, save, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 11.99V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 11.99V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H14.37M18.75 15v6.75M16.5 19.5l2.25 2.25 2.25 -2.25"></path></svg>
+  <span>Document Arrow Down</span>
+</a>
+
+<a href="./document-code" class="icon-card" title="document-code, source file, script, html, developer, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.67V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 12.67V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H12.49M16.13 15.75l-2.63 2.63 2.63 2.63M19.13 15.75l2.63 2.63 -2.63 2.63"></path></svg>
+  <span>Document Code</span>
+</a>
+
+<a href="./document-chart-bar" class="icon-card" title="document-chart-bar, report, analytics, statistics, data, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12.12V11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 12.12V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H10.4M13.5 21.75v-2.25M17.625 21.75v-4.5M21.75 21.75v-7.5"></path></svg>
+  <span>Document Chart Bar</span>
+</a>
+
+<a href="./document-magnifying-glass" class="icon-card" title="document-magnifying-glass, search file, find, inspect, preview, file">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 11.63A3.38 3.38 0 0 0 16.13 8.25H14.63A1.13 1.13 0 0 1 13.5 7.13V5.63A3.38 3.38 0 0 0 10.13 2.25H8.25M19.5 11.63V11.25A9 9 0 0 0 10.5 2.25H5.63C5 2.25 4.5 2.75 4.5 3.38V20.63C4.5 21.25 5 21.75 5.63 21.75H14.22M19.125 16.5a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0ZM18.375 18.375l3.375 3.375"></path></svg>
+  <span>Document Magnifying Glass</span>
 </a>
 
 <a href="./document-duplicate" class="icon-card" title="copy, clone, file, replicate, multiple, document-duplicate">
@@ -988,9 +1463,59 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Folder minus</span>
 </a>
 
+<a href="./folder-check" class="icon-card" title="folder-check, approved, complete, synced, directory">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.06 6.31l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44zM8.5 13.63l2.5 2.5 5 -5"></path></svg>
+  <span>Folder Check</span>
+</a>
+
+<a href="./folder-x-mark" class="icon-card" title="folder-x-mark, delete folder, remove, invalid, directory">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.06 6.31l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44zM9.75 11.25l4.5 4.5M14.25 11.25l-4.5 4.5"></path></svg>
+  <span>Folder X Mark</span>
+</a>
+
+<a href="./folder-arrow-up" class="icon-card" title="folder-arrow-up, upload folder, import, send, directory">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.4 20.25H19.5A2.25 2.25 0 0 0 21.75 18V9A2.25 2.25 0 0 0 19.5 6.75H14.12A1.5 1.5 0 0 1 13.06 6.31L10.94 4.19A1.5 1.5 0 0 0 9.88 3.75H4.5A2.25 2.25 0 0 0 2.25 6V18A2.25 2.25 0 0 0 4.5 20.25H7.6M12 21.75v-9.375M9 15.375l3-3 3 3"></path></svg>
+  <span>Folder Arrow Up</span>
+</a>
+
+<a href="./folder-arrow-down" class="icon-card" title="folder-arrow-down, download folder, export, save, directory">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.4 20.25H19.5A2.25 2.25 0 0 0 21.75 18V9A2.25 2.25 0 0 0 19.5 6.75H14.12A1.5 1.5 0 0 1 13.06 6.31L10.94 4.19A1.5 1.5 0 0 0 9.88 3.75H4.5A2.25 2.25 0 0 0 2.25 6V18A2.25 2.25 0 0 0 4.5 20.25H7.6M12 12v9.75M9 18.75l3 3 3-3"></path></svg>
+  <span>Folder Arrow Down</span>
+</a>
+
+<a href="./folder-code" class="icon-card" title="folder-code, source, project, repository, developer, directory">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.06 6.31l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44zM10.5 11.25l-2.25 2.25 2.25 2.25M13.5 11.25l2.25 2.25 -2.25 2.25"></path></svg>
+  <span>Folder Code</span>
+</a>
+
 <a href="./clipboard" class="icon-card" title="copy, paste, board, notes, tasks, survey, clipboard, senangwebs, sw-jot">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184"></path></svg>
   <span>Clipboard</span>
+</a>
+
+<a href="./clipboard-plus" class="icon-card" title="clipboard-plus, add to clipboard, new task, paste, copy">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.67 3.89A2.25 2.25 0 0 0 13.5 2.25H10.5C9.47 2.25 8.6 2.94 8.33 3.89M15.67 3.89C15.72 4.08 15.75 4.29 15.75 4.5A.75 .75 0 0 1 15 5.25H9A.75 .75 0 0 1 8.25 4.5C8.25 4.29 8.28 4.08 8.33 3.89M15.67 3.89C16.31 3.94 16.95 4 17.59 4.07C18.69 4.2 19.5 5.15 19.5 6.26V12.74M14.97 21.75H6.75A2.25 2.25 0 0 1 4.5 19.5V6.26C4.5 5.15 5.31 4.2 6.41 4.07A48.21 48.21 0 0 1 8.33 3.89M18.75 15.75v6M15.75 18.75h6"></path></svg>
+  <span>Clipboard Plus</span>
+</a>
+
+<a href="./clipboard-minus" class="icon-card" title="clipboard-minus, remove from clipboard, task, paste, copy">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.67 3.89A2.25 2.25 0 0 0 13.5 2.25H10.5C9.47 2.25 8.6 2.94 8.33 3.89M15.67 3.89C15.72 4.08 15.75 4.29 15.75 4.5A.75 .75 0 0 1 15 5.25H9A.75 .75 0 0 1 8.25 4.5C8.25 4.29 8.28 4.08 8.33 3.89M15.67 3.89C16.31 3.94 16.95 4 17.59 4.07C18.69 4.2 19.5 5.15 19.5 6.26V16.4M13.62 21.75H6.75A2.25 2.25 0 0 1 4.5 19.5V6.26C4.5 5.15 5.31 4.2 6.41 4.07A48.21 48.21 0 0 1 8.33 3.89M15.75 19.5h6"></path></svg>
+  <span>Clipboard Minus</span>
+</a>
+
+<a href="./clipboard-check" class="icon-card" title="clipboard-check, copied, task done, complete, survey, inspection">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.67 3.89A2.25 2.25 0 0 0 13.5 2.25H10.5C9.47 2.25 8.6 2.94 8.33 3.89M15.67 3.89C15.72 4.08 15.75 4.29 15.75 4.5A.75 .75 0 0 1 15 5.25H9A.75 .75 0 0 1 8.25 4.5C8.25 4.29 8.28 4.08 8.33 3.89M15.67 3.89C16.31 3.94 16.95 4 17.59 4.07C18.69 4.2 19.5 5.15 19.5 6.26V14M13.75 21.75H6.75A2.25 2.25 0 0 1 4.5 19.5V6.26C4.5 5.15 5.31 4.2 6.41 4.07A48.21 48.21 0 0 1 8.33 3.89M14.63 18.25l2.5 2.5 5 -5"></path></svg>
+  <span>Clipboard Check</span>
+</a>
+
+<a href="./clipboard-x-mark" class="icon-card" title="clipboard-x-mark, clear clipboard, failed, rejected, task">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.67 3.89A2.25 2.25 0 0 0 13.5 2.25H10.5C9.47 2.25 8.6 2.94 8.33 3.89M15.67 3.89C15.72 4.08 15.75 4.29 15.75 4.5A.75 .75 0 0 1 15 5.25H9A.75 .75 0 0 1 8.25 4.5C8.25 4.29 8.28 4.08 8.33 3.89M15.67 3.89C16.31 3.94 16.95 4 17.59 4.07C18.69 4.2 19.5 5.15 19.5 6.26V14.04M13.87 21.75H6.75A2.25 2.25 0 0 1 4.5 19.5V6.26C4.5 5.15 5.31 4.2 6.41 4.07A48.21 48.21 0 0 1 8.33 3.89M16.88 16.5l4.5 4.5M21.38 16.5l-4.5 4.5"></path></svg>
+  <span>Clipboard X Mark</span>
+</a>
+
+<a href="./clipboard-list" class="icon-card" title="clipboard-list, tasks, survey, checklist, form, report">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184M8.25 9.75h4.5M8.25 13.5h7.5M8.25 17.25h6"></path></svg>
+  <span>Clipboard List</span>
 </a>
 
 <a href="./clipboard-document-check" class="icon-card" title="checklist, task, done, audit, inventory, clipboard-document-check">
@@ -1028,9 +1553,49 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Book Stacked</span>
 </a>
 
+<a href="./newspaper" class="icon-card" title="newspaper, news, article, press, media, publication">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5h15a2.25 2.25 0 0 1 2.25 2.25v10.5a2.25 2.25 0 0 1 -2.25 2.25h-15a2.25 2.25 0 0 1 -2.25 -2.25v-10.5a2.25 2.25 0 0 1 2.25 -2.25ZM6 8.625h12M6 12.375h4.5v3.375H6v-3.375ZM14.25 12.375H18M14.25 15.75H18"></path></svg>
+  <span>Newspaper</span>
+</a>
+
+<a href="./sticky-note" class="icon-card" title="sticky-note, memo, reminder, note, post it, annotation">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 21H5.25A2.25 2.25 0 0 1 3 18.75V5.25A2.25 2.25 0 0 1 5.25 3h13.5A2.25 2.25 0 0 1 21 5.25v8.25L13.5 21ZM13.5 21v-5.25a2.25 2.25 0 0 1 2.25-2.25H21M7.5 8.25h9"></path></svg>
+  <span>Sticky Note</span>
+</a>
+
+<a href="./signature" class="icon-card" title="signature, sign, autograph, contract, agreement, handwriting">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.75c3-1.5 7.5-7.5 7.5-10.5C10.5 3.75 9.9 3 9 3 6.75 3 6 7.5 6 11.25c0 3 .75 4.5 2.25 4.5 2.25 0 3-4.5 4.5-4.5 1.2 0 .3 3.75 1.5 3.75.9 0 1.35-1.5 2.25-1.5s.75 1.5 2.25 1.5H21M3 20.25h18"></path></svg>
+  <span>Signature</span>
+</a>
+
 <a href="./bookmark" class="icon-card" title="save, favorite, tag, marker, read later, bookmark">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"></path></svg>
   <span>Bookmark</span>
+</a>
+
+<a href="./bookmark-plus" class="icon-card" title="bookmark-plus, add bookmark, save, read later, favorite">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0zM12 7.13v4.5M9.75 9.38h4.5"></path></svg>
+  <span>Bookmark Plus</span>
+</a>
+
+<a href="./bookmark-minus" class="icon-card" title="bookmark-minus, remove bookmark, unsave, favorite">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0zM9.75 9.38h4.5"></path></svg>
+  <span>Bookmark Minus</span>
+</a>
+
+<a href="./bookmark-check" class="icon-card" title="bookmark-check, saved, bookmarked, favorite, done">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0zM8.5 9.88l2.5 2.5 5 -5"></path></svg>
+  <span>Bookmark Check</span>
+</a>
+
+<a href="./bookmark-x-mark" class="icon-card" title="bookmark-x-mark, delete bookmark, unsave, clear">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0zM9.75 7.5l4.5 4.5M14.25 7.5l-4.5 4.5"></path></svg>
+  <span>Bookmark X Mark</span>
+</a>
+
+<a href="./bookmark-slash" class="icon-card" title="bookmark-slash, unbookmark, unsave, disabled, off">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.58 3.2A48.51 48.51 0 0 1 17.59 3.32C18.69 3.45 19.5 4.4 19.5 5.51V15.12M19.5 20.35V21L12 17.25L4.5 21V5.51C4.5 5.46 4.5 5.4 4.51 5.35M3 3l18 18"></path></svg>
+  <span>Bookmark Slash</span>
 </a>
 
 <a href="./printer" class="icon-card" title="print, document, receipt, paper, office, printer">
@@ -1093,19 +1658,79 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Clock</span>
 </a>
 
+<a href="./clock-plus" class="icon-card" title="clock-plus, add time, schedule, extend, overtime">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6V12H16M20.8 10.11A9 9 0 0 1 21 12A9 9 0 0 1 3 12A9 9 0 0 1 13.89 3.2M19.13 2.25v5.25M16.5 4.88h5.25"></path></svg>
+  <span>Clock Plus</span>
+</a>
+
+<a href="./clock-check" class="icon-card" title="clock-check, on time, scheduled, completed, attendance">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6V12H16M20.47 8.96A9 9 0 0 1 21 12A9 9 0 0 1 3 12A9 9 0 0 1 14.03 3.23M16.63 4.92l1.75 1.75 3.5 -3.5"></path></svg>
+  <span>Clock Check</span>
+</a>
+
+<a href="./alarm-clock" class="icon-card" title="alarm-clock, alarm, wake up, reminder, time, morning">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13.125a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0ZM12 9v4.125l2.625 1.5M2.625 6 6 3M21.375 6 18 3M6.375 18.75l-1.875 2.25M17.625 18.75l1.875 2.25"></path></svg>
+  <span>Alarm Clock</span>
+</a>
+
+<a href="./stopwatch" class="icon-card" title="stopwatch, timer, countdown, speed, lap, sport">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.125 13.875a7.125 7.125 0 1 0 14.25 0a7.125 7.125 0 1 0 -14.25 0ZM12.375 2.25h3.75M14.25 2.25v4.5M14.25 10.125v3.75l2.25 1.5M2.25 9.75h2.25M2.25 13.875h1.5M2.25 18h2.25"></path></svg>
+  <span>Stopwatch</span>
+</a>
+
 <a href="./time-reset" class="icon-card" title="undo, history, restore, backwards, rewind, time-reset">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 12a8.25 8.25 0 108.25-8.25c-2.3 0-4.5 1-6 2.5L3.75 8.5m0-4.5v4.5h4.5M12 7v5l3 0"></path></svg>
   <span>Time Reset</span>
 </a>
 
 <a href="./shopping-cart" class="icon-card" title="buy, checkout, store, retail, ecommerce, shopping-cart">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3.75h1.43a1.5 1.5 0 0 1 1.46 1.16l2.11 8.93A1.5 1.5 0 0 0 8.71 15h8.34a1.5 1.5 0 0 0 1.4-.96L21 7.5H5.75M6.875 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM15.125 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0Z"></path></svg>
   <span>Shopping Cart</span>
 </a>
 
+<a href="./shopping-cart-plus" class="icon-card" title="shopping-cart-plus, add to cart, buy, shop, purchase, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3.75h1.43a1.5 1.5 0 0 1 1.46 1.16l2.11 8.93A1.5 1.5 0 0 0 8.71 15h8.34a1.5 1.5 0 0 0 1.4-.96L20.4 9M6.875 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM15.125 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM13.5 4.5v6M10.5 7.5h6"></path></svg>
+  <span>Shopping Cart Plus</span>
+</a>
+
+<a href="./shopping-cart-minus" class="icon-card" title="shopping-cart-minus, remove from cart, shop, reduce, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3.75h1.43a1.5 1.5 0 0 1 1.46 1.16l2.11 8.93A1.5 1.5 0 0 0 8.71 15h8.34a1.5 1.5 0 0 0 1.4-.96L20.4 9M6.875 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM15.125 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM10.5 9h6"></path></svg>
+  <span>Shopping Cart Minus</span>
+</a>
+
+<a href="./shopping-cart-check" class="icon-card" title="shopping-cart-check, order placed, checkout, purchased, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3.75h1.43a1.5 1.5 0 0 1 1.46 1.16l2.11 8.93A1.5 1.5 0 0 0 8.71 15h8.34a1.5 1.5 0 0 0 1.4-.96L20.4 9M6.875 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM15.125 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM10.25 8.375l2.25 2.25 4.25-4.5"></path></svg>
+  <span>Shopping Cart Check</span>
+</a>
+
+<a href="./shopping-cart-x-mark" class="icon-card" title="shopping-cart-x-mark, empty cart, clear cart, cancel order, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3.75h1.43a1.5 1.5 0 0 1 1.46 1.16l2.11 8.93A1.5 1.5 0 0 0 8.71 15h8.34a1.5 1.5 0 0 0 1.4-.96L20.4 9M6.875 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM15.125 19.5a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM11 5.75l5 5M16 5.75l-5 5"></path></svg>
+  <span>Shopping Cart X Mark</span>
+</a>
+
 <a href="./shopping-bag" class="icon-card" title="buy, checkout, store, mall, retail, shopping-bag">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7.5h15a1.5 1.5 0 0 1 1.48 1.73l-1.55 10.1a2.25 2.25 0 0 1-2.22 1.92H6.79a2.25 2.25 0 0 1-2.22-1.92L3.02 9.23A1.5 1.5 0 0 1 4.5 7.5ZM7.5 11.25c0-5.500 1.500-8.250 4.500-8.250s4.500 2.750 4.500 8.250"></path></svg>
   <span>Shopping Bag</span>
+</a>
+
+<a href="./shopping-bag-plus" class="icon-card" title="shopping-bag-plus, add to bag, buy, shop, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.92 21.25H6.79A2.25 2.25 0 0 1 4.57 19.33L3.02 9.23A1.5 1.5 0 0 1 4.5 7.5H19.5A1.5 1.5 0 0 1 20.98 9.23L20.4 12.99M7.5 11.25C7.5 5.75 9 3 12 3C15 3 16.5 5.75 16.5 11.25M18.75 15.375v5.25M16.125 18h5.25"></path></svg>
+  <span>Shopping Bag Plus</span>
+</a>
+
+<a href="./shopping-bag-minus" class="icon-card" title="shopping-bag-minus, remove from bag, shop, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.12 21.25H6.79A2.25 2.25 0 0 1 4.57 19.33L3.02 9.23A1.5 1.5 0 0 1 4.5 7.5H19.5A1.5 1.5 0 0 1 20.98 9.23L20.31 13.61M7.5 11.25C7.5 5.75 9 3 12 3C15 3 16.5 5.75 16.5 11.25M16.125 16.5h5.25"></path></svg>
+  <span>Shopping Bag Minus</span>
+</a>
+
+<a href="./shopping-bag-check" class="icon-card" title="shopping-bag-check, order placed, purchased, checkout, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.78 21.25H6.79A2.25 2.25 0 0 1 4.57 19.33L3.02 9.23A1.5 1.5 0 0 1 4.5 7.5H19.5A1.5 1.5 0 0 1 20.98 9.23L20.33 13.45M7.5 11.25C7.5 5.75 9 3 12 3C15 3 16.5 5.75 16.5 11.25M15.738 18.106l1.912 1.912 3.612-3.825"></path></svg>
+  <span>Shopping Bag Check</span>
+</a>
+
+<a href="./shopping-bag-x-mark" class="icon-card" title="shopping-bag-x-mark, cancel order, empty bag, shop, ecommerce">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.78 21.25H6.79A2.25 2.25 0 0 1 4.57 19.33L3.02 9.23A1.5 1.5 0 0 1 4.5 7.5H19.5A1.5 1.5 0 0 1 20.98 9.23L20.42 12.91M7.5 11.25C7.5 5.75 9 3 12 3C15 3 16.5 5.75 16.5 11.25M16.5 15.75l4.5 4.5M21 15.75l-4.5 4.5"></path></svg>
+  <span>Shopping Bag X Mark</span>
 </a>
 
 <a href="./basket" class="icon-card" title="buy, checkout, store, market, grocery, basket, senangwebs, cart, shop, sw-buy">
@@ -1116,6 +1741,26 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./credit-card" class="icon-card" title="payment, money, purchase, debit, plastic, credit-card">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"></path></svg>
   <span>Credit Card</span>
+</a>
+
+<a href="./credit-card-plus" class="icon-card" title="credit-card-plus, add card, payment method, bank, billing">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 8.25H21.75M2.25 9H21.75M5.25 14.25H11.25M5.25 16.5H8.25M21.75 14.97V6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75V17.25A2.25 2.25 0 0 0 4.5 19.5H13.24M18.75 15.75v5.25M16.13 18.38h5.25"></path></svg>
+  <span>Credit Card Plus</span>
+</a>
+
+<a href="./credit-card-check" class="icon-card" title="credit-card-check, payment successful, paid, approved, billing">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 8.25H21.75M2.25 9H21.75M5.25 14.25H11.25M5.25 16.5H8.25M21.75 13.47V6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75V17.25A2.25 2.25 0 0 0 4.5 19.5H12.79M15.75 18.57l2 2 4 -4"></path></svg>
+  <span>Credit Card Check</span>
+</a>
+
+<a href="./credit-card-x-mark" class="icon-card" title="credit-card-x-mark, payment failed, declined, expired, billing">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 8.25H21.75M2.25 9H21.75M5.25 14.25H11.25M5.25 16.5H8.25M21.75 13.42V6.75A2.25 2.25 0 0 0 19.5 4.5H4.5A2.25 2.25 0 0 0 2.25 6.75V17.25A2.25 2.25 0 0 0 4.5 19.5H14.17M16.88 16.5l4.5 4.5M21.38 16.5l-4.5 4.5"></path></svg>
+  <span>Credit Card X Mark</span>
+</a>
+
+<a href="./receipt" class="icon-card" title="receipt, invoice, bill, payment, transaction, purchase">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 3.75h19.5M5.25 3.75v16.5l2.25-1.5 2.25 1.5 2.25-1.5 2.25 1.5 2.25-1.5 2.25 1.5V3.75M9 8.25h6M9 12.75h2.25M15 12.75h.01"></path></svg>
+  <span>Receipt</span>
 </a>
 
 <a href="./banknotes" class="icon-card" title="money, cash, payment, bill, finance, banknotes">
@@ -1168,6 +1813,21 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Ticket</span>
 </a>
 
+<a href="./package" class="icon-card" title="package, parcel, box, delivery, shipping, order">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 5.25 3h13.5L21 7.5v11.25A2.25 2.25 0 0 1 18.75 21H5.25A2.25 2.25 0 0 1 3 18.75V7.5ZM3 7.5h18M9 7.5v6l3-1.5 3 1.5v-6"></path></svg>
+  <span>Package</span>
+</a>
+
+<a href="./package-check" class="icon-card" title="package-check, delivered, received, shipped, order, parcel">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.78 21H5.25A2.25 2.25 0 0 1 3 18.75V7.5L5.25 3H18.75L21 7.5V14.05M3 7.5H21M9 7.5V13.5L12 12L15 13.5V7.5M15.738 18.856l1.912 1.912 3.612-3.825"></path></svg>
+  <span>Package Check</span>
+</a>
+
+<a href="./package-x-mark" class="icon-card" title="package-x-mark, delivery failed, returned, cancelled, order, parcel">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.6 21H5.25A2.25 2.25 0 0 1 3 18.75V7.5L5.25 3H18.75L21 7.5V13.6M3 7.5H21M9 7.5V13.5L12 12L15 13.5V7.5M16.5 16.5l4.5 4.5M21 16.5l-4.5 4.5"></path></svg>
+  <span>Package X Mark</span>
+</a>
+
 <a href="./wallet" class="icon-card" title="wallet, digital wallet, balance, payment account, stored value, billing">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 10.5V8.25A2.25 2.25 0 0 0 18 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21H18a2.25 2.25 0 0 0 2.25-2.25V16.5M18 6V3H6a3 3 0 0 0-3 3v2.25M15.75 10.5h5.25a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1 -1.5 1.5h-5.25a1.5 1.5 0 0 1 -1.5 -1.5v-3a1.5 1.5 0 0 1 1.5 -1.5ZM17.25 13.5h.01"></path></svg>
   <span>Wallet</span>
@@ -1176,6 +1836,21 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./coins" class="icon-card" title="coins, credits, tokens, loyalty points, cash balance, currency amount">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.75 10a5.25 2.25 0 10 10.5 0a5.25 2.25 0 10-10.5 0ZM2.75 10v9a5.25 2.25 0 00 10.5 0v-9M2.75 14.5a5.25 2.25 0 00 10.5 0M12.5 4.75a4.5 2.25 0 10 9 0a4.5 2.25 0 10-9 0ZM12.5 4.75M21.5 4.75v9c0 1.25-2.01 2.25-4.5 2.25M21.5 9.25c0 1.25-2.01 2.25-4.5 2.25"></path></svg>
   <span>Coins</span>
+</a>
+
+<a href="./piggy-bank" class="icon-card" title="piggy-bank, savings, money, finance, deposit, budget">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 6h3.75L18 3.75V7.9c.6.5 1.1 1.15 1.45 1.85h2.3V15H19.4c-.5.9-1.25 1.65-2.15 2.25v3h-3V18.4h-4.5v1.85h-3v-3A6 6 0 0 1 10.5 6ZM9 9.75h2.25M15.375 11.25h.01"></path></svg>
+  <span>Piggy Bank</span>
+</a>
+
+<a href="./safe" class="icon-card" title="safe, vault, secure, valuables, deposit box, bank">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 3h13.5a2.25 2.25 0 0 1 2.25 2.25v12a2.25 2.25 0 0 1 -2.25 2.25h-13.5a2.25 2.25 0 0 1 -2.25 -2.25v-12a2.25 2.25 0 0 1 2.25 -2.25ZM6.75 19.5v2.25M17.25 19.5v2.25M7.5 11.25a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM10.5 8.25V6.75M10.5 15.75v-1.5M16.875 9.375v3.75"></path></svg>
+  <span>Safe</span>
+</a>
+
+<a href="./gem" class="icon-card" title="gem, diamond, jewel, premium, precious, value">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 3.75h10.5L21.75 9 12 21 2.25 9l4.5-5.25ZM2.25 9h19.5M6.75 3.75 8.625 9 12 3.75 15.375 9l1.875-5.25M8.625 9 12 21 15.375 9"></path></svg>
+  <span>Gem</span>
 </a>
 
 <a href="./bank" class="icon-card" title="bank, banking, financial institution, bank transfer, treasury, finance">
@@ -1201,6 +1876,51 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./office-building" class="icon-card" title="office building, company, organization, business address, enterprise, workplace, office-building">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V4.5A1.5 1.5 0 0 1 4.5 3H12v18M12 8.25h6a1.5 1.5 0 0 1 1.5 1.5V21M2.25 21h19.5M6.75 6.75h1.5M6.75 10.5h1.5M6.75 14.25h1.5M15.75 12h.75M15.75 15.75h.75M6.75 21v-3H9v3"></path></svg>
   <span>Office Building</span>
+</a>
+
+<a href="./hospital" class="icon-card" title="hospital, clinic, medical, healthcare, emergency, building">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 21V4.5A1.5 1.5 0 0 1 8.25 3h7.5a1.5 1.5 0 0 1 1.5 1.5V21M6.75 12H4.5A1.5 1.5 0 0 0 3 13.5V21h18v-7.5a1.5 1.5 0 0 0-1.5-1.5h-2.25M12 6.375v4.5M9.75 8.625h4.5M12 21v-4.5"></path></svg>
+  <span>Hospital</span>
+</a>
+
+<a href="./factory" class="icon-card" title="factory, industry, manufacturing, plant, production, building">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9.75l5.25 3.75V9.75l5.25 3.75L14.25 3h4.5L21 21H3ZM7.5 17.25h.01M12 17.25h.01M16.5 17.25h.01"></path></svg>
+  <span>Factory</span>
+</a>
+
+<a href="./mosque" class="icon-card" title="mosque, masjid, surau, islam, prayer, worship, building">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9M21 21V9M2.25 21h19.5M3 13.5h18M6.75 13.5C6.75 9.75 10.5 9.375 12 6.75c1.5 2.625 5.25 3 5.25 6.75M11.39 1.74A2.1 2.1 0 1 0 14.01 4.36M9.375 21v-1.125a2.625 2.625 0 0 1 5.25 0V21"></path></svg>
+  <span>Mosque</span>
+</a>
+
+<a href="./tent" class="icon-card" title="tent, camping, outdoor, shelter, travel, adventure">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5 2.25 20.25h19.5L12 4.5ZM10.5 2.25 12 4.5l1.5-2.25M12 12l-4.5 8.25M12 12l4.5 8.25"></path></svg>
+  <span>Tent</span>
+</a>
+
+<a href="./door" class="icon-card" title="door, entrance, exit, room, entry, home">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 21V9.75a6.75 6.75 0 0 1 13.5 0V21M2.25 21h19.5M5.25 9.75h13.5M12 3v6.75M15 15h.01"></path></svg>
+  <span>Door</span>
+</a>
+
+<a href="./bed" class="icon-card" title="bed, bedroom, sleep, hotel, accommodation, furniture">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12V6A2.25 2.25 0 0 1 6.75 3.75h10.5A2.25 2.25 0 0 1 19.5 6v6M2.25 20.25v-6A2.25 2.25 0 0 1 4.5 12h15a2.25 2.25 0 0 1 2.25 2.25v6M2.25 17.25h19.5M8.25 12V9a.75.75 0 0 1 .75-.75h6a.75.75 0 0 1 .75.75v3"></path></svg>
+  <span>Bed</span>
+</a>
+
+<a href="./sofa" class="icon-card" title="sofa, couch, living room, furniture, lounge, seat">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 10.5V7.5a3 3 0 0 1 3-3h7.5a3 3 0 0 1 3 3v3M2.25 12.75a2.25 2.25 0 0 1 4.5 0v1.5h10.5v-1.5a2.25 2.25 0 0 1 4.5 0V18H2.25v-5.25ZM5.25 18v2.25M18.75 18v2.25M12 4.5v9.75"></path></svg>
+  <span>Sofa</span>
+</a>
+
+<a href="./lamp" class="icon-card" title="lamp, light, lighting, furniture, bedside, interior">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h6M6 21V8.25a5.25 5.25 0 0 1 10.5 0v.75M11.25 14.25a5.25 5.25 0 0 1 10.5 0h-10.5ZM16.5 17.625v1.125"></path></svg>
+  <span>Lamp</span>
+</a>
+
+<a href="./washing-machine" class="icon-card" title="washing-machine, laundry, clean, appliance, clothes, home">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.25h12a2.25 2.25 0 0 1 2.25 2.25v15a2.25 2.25 0 0 1 -2.25 2.25h-12a2.25 2.25 0 0 1 -2.25 -2.25v-15a2.25 2.25 0 0 1 2.25 -2.25ZM7.5 13.5a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0ZM7.5 6h.01M12.75 6h3.75"></path></svg>
+  <span>Washing Machine</span>
 </a>
 
 <a href="./presentation-chart-line" class="icon-card" title="analytics, graph, stats, report, data, trends, presentation-chart-line">
@@ -1281,6 +2001,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./pencil" class="icon-card" title="edit, write, draw, modify, update, pencil">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125"></path></svg>
   <span>Pencil</span>
+</a>
+
+<a href="./pencil-square" class="icon-card" title="pencil-square, edit, compose, write, modify, form">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.25 9V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25h2.25M7.5 8.25h7.5M7.5 12h3.75M19.2 12.3a1.59 1.59 0 0 1 2.25 2.25l-6.45 6.45-3 .75.75-3 6.45-6.45Z"></path></svg>
+  <span>Pencil Square</span>
 </a>
 
 <a href="./brush" class="icon-card" title="brush, paint, draw, art, design, style, edit, creative, stroke, painting">
@@ -1623,9 +2348,39 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Map Pin</span>
 </a>
 
+<a href="./map-pin-plus" class="icon-card" title="map-pin-plus, add location, new place, marker, address">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10.5A3 3 0 0 1 9 10.5A3 3 0 0 1 15 10.5ZM19.5 10.58C19.45 17.67 12 21.75 12 21.75C12 21.75 4.5 17.64 4.5 10.5A7.5 7.5 0 0 1 13.87 3.24M19.13 2.25v5.25M16.5 4.88h5.25"></path></svg>
+  <span>Map Pin Plus</span>
+</a>
+
+<a href="./map-pin-minus" class="icon-card" title="map-pin-minus, remove location, place, marker, address">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10.5A3 3 0 0 1 9 10.5A3 3 0 0 1 15 10.5ZM18.55 6.85A7.5 7.5 0 0 1 19.5 10.5C19.5 17.64 12 21.75 12 21.75C12 21.75 4.5 17.64 4.5 10.5A7.5 7.5 0 0 1 13.46 3.14M16.5 3.75h5.25"></path></svg>
+  <span>Map Pin Minus</span>
+</a>
+
+<a href="./map-pin-check" class="icon-card" title="map-pin-check, arrived, visited, delivered, location, check in">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10.5A3 3 0 0 1 9 10.5A3 3 0 0 1 15 10.5ZM19.44 9.58A7.5 7.5 0 0 1 19.5 10.5C19.5 17.64 12 21.75 12 21.75C12 21.75 4.5 17.64 4.5 10.5A7.5 7.5 0 0 1 14 3.27M16.63 4.92l1.75 1.75 3.5 -3.5"></path></svg>
+  <span>Map Pin Check</span>
+</a>
+
+<a href="./map-pin-x-mark" class="icon-card" title="map-pin-x-mark, delete location, unavailable, marker, address">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10.5A3 3 0 0 1 9 10.5A3 3 0 0 1 15 10.5ZM19.35 9.03A7.5 7.5 0 0 1 19.5 10.5C19.5 17.64 12 21.75 12 21.75C12 21.75 4.5 17.64 4.5 10.5A7.5 7.5 0 0 1 14.36 3.38M17.25 2.25l4.5 4.5M21.75 2.25l-4.5 4.5"></path></svg>
+  <span>Map Pin X Mark</span>
+</a>
+
+<a href="./map-pin-slash" class="icon-card" title="map-pin-slash, location off, no gps, privacy, disabled">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.34 3.95A7.5 7.5 0 0 1 19.5 10.5C19.5 11.91 19.21 13.2 18.74 14.36M16.79 17.64C14.64 20.3 12 21.75 12 21.75C12 21.75 4.5 17.64 4.5 10.5A7.5 7.5 0 0 1 5.65 6.5M3 3l18 18"></path></svg>
+  <span>Map Pin Slash</span>
+</a>
+
 <a href="./globe-alt" class="icon-card" title="world, internet, web, earth, network, global, globe-alt">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"></path></svg>
   <span>Globe Alt</span>
+</a>
+
+<a href="./compass" class="icon-card" title="compass, navigation, direction, explore, north, orientation">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.33 3.31A9 9 0 0 1 20.69 9.67M20.69 14.33A9 9 90 0 1 14.33 20.69M9.67 20.69A9 9 180 0 1 3.31 14.33M3.31 9.67A9 9 270 0 1 9.67 3.31M15 6.8L14.27 13.31L9 17.2L9.73 10.69L15 6.8ZM9.73 10.69L14.27 13.31"></path></svg>
+  <span>Compass</span>
 </a>
 
 <a href="./truck" class="icon-card" title="delivery, shipping, transport, vehicle, logistics, lorry, truck">
@@ -1638,14 +2393,64 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Car</span>
 </a>
 
+<a href="./bus" class="icon-card" title="bus, transport, coach, public transit, vehicle, travel">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3h15a2.25 2.25 0 0 1 2.25 2.25v12h-2.625M14.625 17.25h-5.25M4.875 17.25H2.25v-12A2.25 2.25 0 0 1 4.5 3M2.25 10.125h19.5M8.75 3v7.125M15.25 3v7.125M4.875 18a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0ZM14.625 18a2.25 2.25 0 1 0 4.5 0a2.25 2.25 0 1 0 -4.5 0Z"></path></svg>
+  <span>Bus</span>
+</a>
+
+<a href="./bicycle" class="icon-card" title="bicycle, bike, cycling, ride, transport, exercise">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.875 16.5a3.75 3.75 0 1 0 7.5 0a3.75 3.75 0 1 0 -7.5 0ZM14.625 16.5a3.75 3.75 0 1 0 7.5 0a3.75 3.75 0 1 0 -7.5 0ZM5.625 16.5 8.25 6H5.25M7.5 9c.75 4.5 2.25 7.5 5.25 7.5h5.625M12.75 16.5l2.25-8.25M13.125 8.25h3.75"></path></svg>
+  <span>Bicycle</span>
+</a>
+
 <a href="./sailboat" class="icon-card" title="sailboat, boat, sail, sailing, water, sea, transport, travel">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13.5M9 5.25 3 13.5h6V5.25ZM15 6.75l6 6.75h-6V6.75ZM2.25 16.5h19.5l-3 4.5H6l-3.75-4.5Z"></path></svg>
   <span>Sailboat</span>
 </a>
 
+<a href="./marine-ship" class="icon-card" title="marine-ship, ship, cruise, ferry, vessel, sea, ocean, transport">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12.75h19.5L19.5 18M2.25 12.75l1.5 5.25M5.25 12.75v-4.5h11.25l2.25 4.5M9 8.25v-5.25h3.75v5.25M2.25 20.25c1.625 1.5 3.25 1.5 4.875 0s3.25-1.5 4.875 0 3.25 1.5 4.875 0 3.25-1.5 4.875 0"></path></svg>
+  <span>Marine Ship</span>
+</a>
+
+<a href="./container-ship" class="icon-card" title="container-ship, cargo, freight, shipping, logistics, vessel, port, transport">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 15h19.5l-1.875 4.5a2.25 2.25 0 0 1-2.1 1.5H6a2.25 2.25 0 0 1-2.1-1.5ZM4.5 15V5.25h3.75V15M11.25 15V6.75h8.25V15M11.25 10.875h8.25M15.375 6.75V15"></path></svg>
+  <span>Container Ship</span>
+</a>
+
 <a href="./train" class="icon-card" title="train, rail, railway, railroad, transport, travel, transit">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9A2.25 2.25 0 0 1 18.75 5.25v10.5A2.25 2.25 0 0 1 16.5 18h-9a2.25 2.25 0 0 1-2.25-2.25V5.25A2.25 2.25 0 0 1 7.5 3ZM5.25 10.5h13.5M12 3v7.5M8.25 14.25h0M15.75 14.25h0M8.25 18l-3 3M15.75 18l3 3"></path></svg>
   <span>Train</span>
+</a>
+
+<a href="./steam-train" class="icon-card" title="steam-train, steam engine, locomotive, railway, heritage, vintage, rail, transport">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 10.5a5.25 5.25 0 1 0 10.5 0a5.25 5.25 0 1 0 -10.5 0ZM11.5 10.5a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM12 10.5h.01M12 5.25v-3M9.75 2.25h4.5M3.75 15.75H20.25M5.25 15.75 3 21.75H21L18.75 15.75M12 15.75v6M8.625 15.75 7.5 21.75M15.375 15.75 16.5 21.75"></path></svg>
+  <span>Steam Train</span>
+</a>
+
+<a href="./airplane" class="icon-card" title="airplane, flight, plane, travel, airport, aviation">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.3 5.7L17.35 9.51L14.73 12.14L15.92 20.49L14.49 21.92L11.15 15.72L9.24 17.63L9.71 20.01L8.76 20.97L3.03 15.24L3.99 14.29L6.37 14.76L8.28 12.85L2.08 9.51L3.51 8.08L11.86 9.27L14.49 6.65L18.3 5.7Z"></path></svg>
+  <span>Airplane</span>
+</a>
+
+<a href="./luggage" class="icon-card" title="luggage, suitcase, baggage, travel, trip, vacation">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 7.5h9a2.25 2.25 0 0 1 2.25 2.25v7.5a2.25 2.25 0 0 1 -2.25 2.25h-9a2.25 2.25 0 0 1 -2.25 -2.25v-7.5a2.25 2.25 0 0 1 2.25 -2.25ZM9 7.5v-3A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5v3M9.75 11.25v4.5M14.25 11.25v4.5M8.25 19.5v2.25M15.75 19.5v2.25"></path></svg>
+  <span>Luggage</span>
+</a>
+
+<a href="./fuel-pump" class="icon-card" title="fuel-pump, petrol, gas station, petrol station, diesel, refuel">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 21V5.25A2.25 2.25 0 0 1 6 3h6.75A2.25 2.25 0 0 1 15 5.25V21M2.25 21H16.5M7.5 6.75h3.75v3.75H7.5V6.75ZM15 13.5h1.5a1.5 1.5 0 0 1 1.5 1.5v2.25a1.875 1.875 0 0 0 3.75 0V9L18 5.25"></path></svg>
+  <span>Fuel Pump</span>
+</a>
+
+<a href="./parking" class="icon-card" title="parking, car park, vehicle, lot, sign, transport">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 2.25h10.5a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1 -2.25 2.25h-10.5a2.25 2.25 0 0 1 -2.25 -2.25v-9a2.25 2.25 0 0 1 2.25 -2.25ZM12 15.75v6M8.25 21.75h7.5M10.5 12.375V6h2.25a2.0625 2.0625 0 0 1 0 4.125H10.5"></path></svg>
+  <span>Parking</span>
+</a>
+
+<a href="./traffic-light" class="icon-card" title="traffic-light, signal, stop, go, road, intersection">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 2.25h5.25a2.25 2.25 0 0 1 2.25 2.25v11.25a2.25 2.25 0 0 1 -2.25 2.25h-5.25a2.25 2.25 0 0 1 -2.25 -2.25v-11.25a2.25 2.25 0 0 1 2.25 -2.25ZM7.375 6a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM7.875 6h.01M7.375 10.125a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM7.875 10.125h.01M7.375 14.25a0.5 0.5 0 1 0 1 0a0.5 0.5 0 1 0 -1 0ZM7.875 14.25h.01M12.75 6h6M12.75 14.25h6M18.75 2.25v19.5M15.75 21.75h6"></path></svg>
+  <span>Traffic Light</span>
 </a>
 
 <a href="./route" class="icon-card" title="route, itinerary, directions, journey, origin destination, waypoints">
@@ -1668,9 +2473,19 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Light Bulb</span>
 </a>
 
+<a href="./light-bulb-slash" class="icon-card" title="light-bulb-slash, light off, no ideas, disabled, energy saving">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.29 13.91C19.06 12.7 19.5 11.26 19.5 9.75A7.5 7.5 0 0 0 12 2.25A7.5 7.5 0 0 0 7.87 3.49M5.38 6.23A7.5 7.5 0 0 0 4.5 9.75C4.5 12.25 5.7 14.55 7.6 15.95C8.4 16.55 9 17.35 9 18.35V20.25A.75 .75 0 0 0 9.75 21H14.25A.75 .75 0 0 0 15 20.25V18.35C15 17.66 15.28 17.07 15.72 16.57M10 17H14M11 22H13M3 3l18 18"></path></svg>
+  <span>Light Bulb Slash</span>
+</a>
+
 <a href="./bolt" class="icon-card" title="energy, power, fast, lightning, flash, electric, bolt">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.76 3.43Q15 2.25 14.18 3.13L6.27 11.65Q5.25 12.75 6.69 13.16L9.63 14Q10.5 14.25 10.24 15.11L8.59 20.6Q8.25 21.75 9.1 20.9L17.69 12.31Q18.75 11.25 17.31 10.84L14.37 10Q13.5 9.75 13.68 8.87Z"></path></svg>
   <span>Bolt</span>
+</a>
+
+<a href="./bolt-slash" class="icon-card" title="bolt-slash, no power, flash off, power outage, disabled">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.66 9.27C13.64 9.15 13.65 9.02 13.68 8.87L14.76 3.43C14.92 2.64 14.73 2.54 14.18 3.13L10.97 6.59M8.45 9.3L6.27 11.65C5.59 12.38 5.73 12.89 6.69 13.16L9.63 14C10.21 14.17 10.41 14.54 10.24 15.11L8.59 20.6C8.36 21.37 8.53 21.47 9.1 20.9L14.58 15.42M17.19 12.81L17.69 12.31C18.4 11.6 18.27 11.11 17.31 10.84L14.39 10.01M3 3l18 18"></path></svg>
+  <span>Bolt Slash</span>
 </a>
 
 <a href="./moon" class="icon-card" title="dark mode, night, sleep, weather, crescent, moon">
@@ -1683,19 +2498,64 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Sun</span>
 </a>
 
+<a href="./sunrise" class="icon-card" title="sunrise, morning, dawn, subuh, weather, day">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 17.25h19.5M6.75 17.25a5.25 5.25 0 0 1 10.5 0M6.75 21h10.5M12 8.25v-6M9.375 4.875 12 2.25l2.625 2.625M4.125 9.375l1.125 1.125M19.875 9.375 18.75 10.5"></path></svg>
+  <span>Sunrise</span>
+</a>
+
+<a href="./sunset" class="icon-card" title="sunset, evening, dusk, maghrib, weather, night">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 17.25h19.5M6.75 17.25a5.25 5.25 0 0 1 10.5 0M6.75 21h10.5M12 2.25v6M9.375 5.625 12 8.25l2.625-2.625M4.125 9.375l1.125 1.125M19.875 9.375 18.75 10.5"></path></svg>
+  <span>Sunset</span>
+</a>
+
 <a href="./cloud" class="icon-card" title="weather, sky, overcast, upload, server, cloud">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-4.232-3.943 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 19.13A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 9.51 8.46A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 18.38 19.13H6.75Z"></path></svg>
   <span>Cloud</span>
 </a>
 
+<a href="./cloud-check" class="icon-card" title="cloud-check, synced, saved, backup complete, uploaded, online">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 19.13A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 9.51 8.46A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 18.38 19.13H6.75ZM9 13.875l2.375 2.375 4.5-4.75"></path></svg>
+  <span>Cloud Check</span>
+</a>
+
+<a href="./cloud-x-mark" class="icon-card" title="cloud-x-mark, sync failed, upload error, offline, cancelled">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 19.13A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 9.51 8.46A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 18.38 19.13H6.75ZM10.5 11.625l4.5 4.5M15 11.625l-4.5 4.5"></path></svg>
+  <span>Cloud X Mark</span>
+</a>
+
+<a href="./cloud-slash" class="icon-card" title="cloud-slash, offline, not synced, disconnected, no cloud">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.28 19.13H6.75A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 7.05 7.9M10.87 6.49A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 21.47 17.09M3 3l18 18"></path></svg>
+  <span>Cloud Slash</span>
+</a>
+
+<a href="./cloud-sun" class="icon-card" title="cloud-sun, partly cloudy, weather, forecast, daytime">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.05 21A3.51 3.51 0 0 1 7.73 14.86A2.93 2.93 0 0 1 12.2 12.68A4.68 4.68 0 0 1 20.81 16.36A2.64 2.64 0 0 1 19.12 21L10.05 21ZM6.12 10.88A3.38 3.38 0 0 1 5.25 8.63A3.38 3.38 0 0 1 11.94 7.98M8.63 2.63L8.63 2.25M4.38 4.38L4.12 4.12M2.63 8.63L2.25 8.63M12.87 4.38L13.13 4.12"></path></svg>
+  <span>Cloud Sun</span>
+</a>
+
 <a href="./cloud-arrow-up" class="icon-card" title="cloud, upload, backup, storage, sync, save, cloud-arrow-up">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5h.25M17 19.5H18a3.75 3.75 0 0 0 1.332-7.257 3 3 0 0 0-4.232-3.943 5.25 5.25 0 0 0-10.233 2.33A4.502 4.502 0 0 0 2.25 15M12 21v-9m-3 3 3-3 3 3"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 19.1A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 9.51 8.46A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 18.38 19.13H17.8M12 21.75v-9.375M9.375 15 12 12.375 14.625 15"></path></svg>
   <span>Cloud Arrow Up</span>
 </a>
 
 <a href="./cloud-arrow-down" class="icon-card" title="cloud, download, restore, storage, sync, receive, cloud-arrow-down">
-  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5h.25M17 19.5H18a3.75 3.75 0 0 0 1.332-7.257 3 3 0 0 0-4.232-3.943 5.25 5.25 0 0 0-10.233 2.33A4.502 4.502 0 0 0 2.25 15M12 12v9m-2.5-2.5 2.5 2.5 2.5-2.5"></path></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 19.1A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 9.51 8.46A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 18.38 19.13H17.8M12 12.375v9.375M9.375 19.125 12 21.75l2.625-2.625"></path></svg>
   <span>Cloud Arrow Down</span>
+</a>
+
+<a href="./cloud-rain" class="icon-card" title="cloud-rain, weather, rainy, shower, forecast, monsoon">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 16.5A4.5 4.5 0 0 1 3.77 8.63A3.75 3.75 0 0 1 9.51 5.83A6 6 0 0 1 20.55 10.54A3.38 3.38 0 0 1 18.38 16.5H6.75ZM7.5 19.875v1.875M12 19.875v1.875M16.5 19.875v1.875"></path></svg>
+  <span>Cloud Rain</span>
+</a>
+
+<a href="./cloud-snow" class="icon-card" title="cloud-snow, snowing, winter, weather, forecast, cold">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 16.5A4.5 4.5 0 0 1 3.77 8.63A3.75 3.75 0 0 1 9.51 5.83A6 6 0 0 1 20.55 10.54A3.38 3.38 0 0 1 18.38 16.5H6.75ZM7.5 19.875h.01M12 19.875h.01M16.5 19.875h.01M9.75 21.75h.01M14.25 21.75h.01"></path></svg>
+  <span>Cloud Snow</span>
+</a>
+
+<a href="./cloud-bolt" class="icon-card" title="cloud-bolt, thunderstorm, lightning, storm, weather, forecast">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 16.47A4.5 4.5 0 0 1 3.77 8.63A3.75 3.75 0 0 1 9.51 5.83A6 6 0 0 1 20.55 10.54A3.38 3.38 0 0 1 18.38 16.5H17.8M12.75 11.25 9.75 16.5h4.5l-3 5.25"></path></svg>
+  <span>Cloud Bolt</span>
 </a>
 
 <a href="./thunder" class="icon-card" title="weather, storm, lightning, rain, flash, thunder">
@@ -1703,9 +2563,64 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Thunder</span>
 </a>
 
+<a href="./snowflake" class="icon-card" title="snowflake, snow, winter, cold, freeze, weather">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.75L12 2.25M10.13 3.75L13.88 3.75M16.55 9.38L20.44 7.12M18.21 6.25L20.08 9.5M16.55 14.62L20.44 16.88M20.08 14.5L18.21 17.75M12 17.25L12 21.75M13.88 20.25L10.13 20.25M7.45 14.63L3.56 16.88M5.79 17.75L3.92 14.5M7.45 9.38L3.56 7.12M3.92 9.5L5.79 6.25M12 6.75l4.547 2.625v5.25L12 17.25l-4.547-2.625v-5.25L12 6.75ZM12 12h.01"></path></svg>
+  <span>Snowflake</span>
+</a>
+
+<a href="./wind" class="icon-card" title="wind, weather, breeze, air, gust, blow">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.25h7.5A2.25 2.25 0 1 0 8.25 6M3 12h15.375A2.625 2.625 0 1 0 15.75 9.375M3 15.75h11.25a2.625 2.625 0 1 1-2.625 2.625"></path></svg>
+  <span>Wind</span>
+</a>
+
+<a href="./umbrella" class="icon-card" title="umbrella, rain, weather, protection, insurance, cover">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12.75a9.75 9.75 0 0 1 19.5 0 3.25 2.625 0 0 0-6.5 0 3.25 2.625 0 0 0-6.5 0 3.25 2.625 0 0 0-6.5 0ZM12 10.5v9a2.25 2.25 0 0 0 4.5 0M12 3v-.75"></path></svg>
+  <span>Umbrella</span>
+</a>
+
+<a href="./thermometer" class="icon-card" title="thermometer, temperature, weather, fever, heat, measurement">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14.25v-9a3 3 0 0 1 6 0v9a4.2 4.2 0 1 1-6 0ZM12 9.75v7.5"></path></svg>
+  <span>Thermometer</span>
+</a>
+
+<a href="./droplet" class="icon-card" title="droplet, water, liquid, drop, humidity, blood">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.25C9 6 5.25 9.75 5.25 14.25a6.75 6.75 0 0 0 13.5 0C18.75 9.75 15 6 12 2.25ZM12 17.25a3 3 0 0 1-3-3"></path></svg>
+  <span>Droplet</span>
+</a>
+
+<a href="./flame" class="icon-card" title="flame, fire, hot, burn, trending, streak">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.75a7.5 7.5 0 0 0 7.5-7.5c0-3-1.5-5.25-3-6.75-.3 1.5-1.2 2.6-2.25 3 0-3-.75-6-3.75-8.25 0 4.5-6 6.75-6 12a7.5 7.5 0 0 0 7.5 7.5ZM12 21.75a3 3 0 0 1-3-3c0-1.5 1.5-2.25 3-4.5 1.5 2.25 3 3 3 4.5a3 3 0 0 1-3 3Z"></path></svg>
+  <span>Flame</span>
+</a>
+
+<a href="./mountain" class="icon-card" title="mountain, peak, hiking, landscape, nature, summit">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 19.5 9 5.25l4.1 8.65 2.65-4.15 6 9.75H2.25ZM6.513 10.5 9 12.375l2.487-1.875"></path></svg>
+  <span>Mountain</span>
+</a>
+
+<a href="./tree" class="icon-card" title="tree, pine, forest, nature, plant, environment">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.25 6.75 9H9l-4.5 6.75h15L15 9h2.25L12 2.25ZM12 15.75v6"></path></svg>
+  <span>Tree</span>
+</a>
+
 <a href="./leaf" class="icon-card" title="leaf, eco mode, sustainability, environment, carbon footprint, green initiative">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3C10.5 3 3 6.75 3 13.5A7.5 7.5 0 0 0 10.5 21C17.25 21 21 13.5 21 3ZM3 21 15 9"></path></svg>
   <span>Leaf</span>
+</a>
+
+<a href="./flower" class="icon-card" title="flower, tulip, bloom, plant, garden, nature">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 3.75 9.375 6 12 3l2.625 3 2.625-2.25V9a5.25 5.25 0 0 1-10.5 0V3.75ZM12 14.25v7.5M12 21.75c-3.75 0-6-1.5-6.75-4.5 3.75 0 6 1.5 6.75 4.5ZM12 21.75c3.75 0 6-1.5 6.75-4.5-3.75 0-6 1.5-6.75 4.5Z"></path></svg>
+  <span>Flower</span>
+</a>
+
+<a href="./paw" class="icon-card" title="paw, pet, animal, dog, cat, veterinary">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.25c-3 0-6 3.75-6 6.375 0 1.8 1.2 2.625 2.625 2.625 1.2 0 2.1-.75 3.375-.75s2.175.75 3.375.75C16.8 20.25 18 19.425 18 17.625c0-2.625-3-6.375-6-6.375ZM2.625 11.25a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0ZM7.25 5.25a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM13.25 5.25a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0 -3.5 0ZM18.375 11.25a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0Z"></path></svg>
+  <span>Paw</span>
+</a>
+
+<a href="./fish" class="icon-card" title="fish, seafood, animal, sea, fishing, aquarium">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 12C4.5 8.25 7.5 6.75 10.5 6.75c3.75 0 6 2.25 7.5 5.25-1.5 3-3.75 5.25-7.5 5.25-3 0-6-1.5-8.25-5.25ZM18 12l3.75-4.5v9L18 12ZM11.25 9.75a4.5 4.5 0 0 1 0 4.5M7.5 11.25h.01"></path></svg>
+  <span>Fish</span>
 </a>
 
 <a href="./controller" class="icon-card" title="game, play, joystick, gamepad, console, controller, senangwebs, vr, sw-verse">
@@ -1718,9 +2633,49 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Game</span>
 </a>
 
+<a href="./dice" class="icon-card" title="dice, game, random, chance, luck, board game">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.39 3.59L18.24 6.14A3.38 3.38 18 0 1 20.41 10.39L17.86 18.24A3.38 3.38 18 0 1 13.61 20.41L5.76 17.86A3.38 3.38 18 0 1 3.59 13.61L6.14 5.76A3.38 3.38 18 0 1 10.39 3.59ZM9.83 7.75L9.84 7.75M12 12L12.01 12M14.17 16.25L14.18 16.26"></path></svg>
+  <span>Dice</span>
+</a>
+
+<a href="./wau" class="icon-card" title="wau, kite, wau bulan, malaysia, traditional, culture">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.757 2.454C13.061 2.454 21.546 10.939 21.546 16.243 16.243 16.243 7.757 7.757 7.757 2.454ZM5.106 8.288C1.747 11.646 1.924 15.712 5.106 18.894 8.288 22.076 12.354 22.253 15.712 18.894 12.795 19.69 10.674 18.629 8.023 15.977 5.371 13.326 4.31 11.205 5.106 8.288ZM19.425 4.575L8.023 15.977"></path></svg>
+  <span>Wau</span>
+</a>
+
 <a href="./cake" class="icon-card" title="birthday, celebrate, party, dessert, food, cake">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.871c1.355 0 2.697.056 4.024.166C17.155 8.51 18 9.473 18 10.608v2.513M15 8.25v-1.5m-6 1.5v-1.5m12 9.75l-1.5.75a3.354 3.354 0 01-3 0 3.354 3.354 0 00-3 0 3.354 3.354 0 01-3 0 3.354 3.354 0 00-3 0 3.354 3.354 0 01-3 0L3 16.5m15-3.379a48.474 48.474 0 00-6-.371c-2.032 0-4.034.126-6 .371m12 0c.39.049.777.102 1.163.16 1.07.163 1.837 1.09 1.837 2.175v5.169c0 .621-.504 1.125-1.125 1.125H4.125A1.125 1.125 0 013 20.625v-5.169c0-1.085.768-2.012 1.837-2.175a48.041 48.041 0 011.163-.16"></path></svg>
   <span>Cake</span>
+</a>
+
+<a href="./cup" class="icon-card" title="cup, coffee, tea, drink, hot, cafe, mug">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9h12v6.75a4.5 4.5 0 0 1-4.5 4.5H9a4.5 4.5 0 0 1-4.5-4.5V9ZM16.5 10.5H18a2.625 2.625 0 0 1 0 5.25h-1.5M8.25 3v2.25M12.75 3v2.25"></path></svg>
+  <span>Cup</span>
+</a>
+
+<a href="./utensils" class="icon-card" title="utensils, restaurant, food, fork, knife, dining">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 2.25V7.5a3.375 3.375 0 0 0 6.75 0V2.25M7.125 2.25v19.5M16.5 21.75V2.25c2.25 1.5 3.75 4.5 3.75 8.25 0 2.25-.75 3.75-3.75 3.75"></path></svg>
+  <span>Utensils</span>
+</a>
+
+<a href="./bowl" class="icon-card" title="bowl, noodles, rice, meal, chopsticks, food">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 11.25h19.5a9.75 9 0 0 1-5.25 7.95v1.05h-9V19.2a9.75 9 0 0 1-5.25-7.95ZM10.5 11.25l8.25-9M15 11.25l6.75-5.625"></path></svg>
+  <span>Bowl</span>
+</a>
+
+<a href="./apple" class="icon-card" title="apple, fruit, food, healthy, nutrition, education">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7.5c-1.2-.6-2.4-.75-3.75-.75-3 0-4.5 2.4-4.5 5.25 0 4.5 2.625 9 5.25 9 1.2 0 1.8-.6 3-.6s1.8.6 3 .6c2.625 0 5.25-4.5 5.25-9 0-2.85-1.5-5.25-4.5-5.25-1.35 0-2.55.15-3.75.75ZM12 7.5c0-2.25 1.2-4.2 3.75-5.25"></path></svg>
+  <span>Apple</span>
+</a>
+
+<a href="./ice-cream" class="icon-card" title="ice-cream, dessert, popsicle, sweet, lolly, treat">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.75 15.75V7.5a5.25 5.25 0 0 1 10.5 0v8.25H6.75ZM12 15.75v6M10.125 7.875v4.125M13.875 7.875v4.125"></path></svg>
+  <span>Ice Cream</span>
+</a>
+
+<a href="./ketupat" class="icon-card" title="ketupat, raya, rice cake, malaysia, festive, eid, food">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.25l7.5 7.5-7.5 7.5-7.5-7.5 7.5-7.5ZM8.25 6l7.5 7.5M15.75 6l-7.5 7.5M12 17.25c-.3 2.25-1.8 3.9-4.5 4.5M12 17.25c.3 2.25 1.8 3.9 4.5 4.5"></path></svg>
+  <span>Ketupat</span>
 </a>
 
 <a href="./gift" class="icon-card" title="present, reward, bonus, box, surprise, giveaway, gift">
@@ -1738,9 +2693,29 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Medal</span>
 </a>
 
+<a href="./target" class="icon-card" title="target, goal, bullseye, aim, objective, accuracy">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 9.75a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0ZM8.625 9.75a3.375 3.375 0 1 0 6.75 0a3.375 3.375 0 1 0 -6.75 0ZM12 9.75h.01M7.875 16.125 5.625 21.75M16.125 16.125l2.25 5.625"></path></svg>
+  <span>Target</span>
+</a>
+
+<a href="./dumbbell" class="icon-card" title="dumbbell, gym, fitness, workout, exercise, weight">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.625 12h6.75M6.25 6h1.375a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-1.375a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1ZM16.375 6h1.375a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-1.375a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1ZM2.25 9.75v4.5M21.75 9.75v4.5"></path></svg>
+  <span>Dumbbell</span>
+</a>
+
+<a href="./shuttlecock" class="icon-card" title="shuttlecock, badminton, sport, racket, birdie, game">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 16.5h6V18a3 3 0 0 1-6 0v-1.5ZM9 16.5 4.5 3.75l3.75 1.5L12 3l3.75 2.25 3.75-1.5L15 16.5M6.882 10.5h10.236"></path></svg>
+  <span>Shuttlecock</span>
+</a>
+
 <a href="./pushpin" class="icon-card" title="pushpin, pin item, pinned items, keep visible, affix, tack">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 2.25l5.25 5.25M17.25 3l-4.5 4.5-3 .75-3 3 6 6 3-3 .75-3L21 6.75M9.75 14.25l-7.5 7.5"></path></svg>
   <span>Pushpin</span>
+</a>
+
+<a href="./pushpin-slash" class="icon-card" title="pushpin-slash, unpin, detach, remove pin, off">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 2.25L21.75 7.5M17.25 3L12.75 7.5L12.06 7.67M8.58 9.42L6.75 11.25L12.75 17.25L14.58 15.42M16.33 11.94L16.5 11.25L21 6.75M9.75 14.25L2.25 21.75M3 3l18 18"></path></svg>
+  <span>Pushpin Slash</span>
 </a>
 
 <a href="./cookie" class="icon-card" title="cookie, cookie consent, browser storage, privacy preferences, tracking, consent">
@@ -1768,6 +2743,16 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Flask</span>
 </a>
 
+<a href="./atom" class="icon-card" title="atom, science, physics, molecule, nuclear, react">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.25 12a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0ZM12 12h.01M10.58 16.66A4.88 4.88 0 0 0 16.88 12A4.88 4.88 0 0 0 7.13 11.91M7.31 14.87a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0ZM8.06 14.87h.01M16.88 4A9.38 9.38 0 0 0 2.63 12A9.38 9.38 0 0 0 21.38 12A9.38 9.38 0 0 0 20.78 8.71M18.47 6.02a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0ZM19.22 6.02h.01"></path></svg>
+  <span>Atom</span>
+</a>
+
+<a href="./magnet" class="icon-card" title="magnet, attract, magnetic, snap, physics, retention">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 3h4.5v9a3.75 3.75 0 0 0 7.5 0V3h4.5v9a8.25 8.25 0 0 1-16.5 0V3ZM3.75 7.5h4.5M15.75 7.5h4.5"></path></svg>
+  <span>Magnet</span>
+</a>
+
 <a href="./graduation-cap" class="icon-card" title="graduation cap, education, courses, learning platform, qualification, training, graduation-cap">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.25 9 12 4.5 21.75 9 12 13.5 2.25 9ZM6 10.75v6.5c3.75 3 8.25 3 12 0v-6.5M21.75 9v8.25"></path></svg>
   <span>Graduation Cap</span>
@@ -1776,6 +2761,11 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./wrench" class="icon-card" title="wrench, maintenance, repair, service tools, troubleshooting, technical service">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.25 6.75l3 3L21 6a5.25 5.25 0 0 1-6.75 6.75L6 21a2.121 2.121 0 0 1-3-3l8.25-8.25A5.25 5.25 0 0 1 18 3l-3.75 3.75Z"></path></svg>
   <span>Wrench</span>
+</a>
+
+<a href="./hammer" class="icon-card" title="hammer, tool, build, repair, construction, carpentry">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 3h10.5a6 6 0 0 1 6 5.25h-6v1.5h-4.5v-1.5h-6V3ZM9.75 9.75v10.5a1.5 1.5 0 0 0 1.5 1.5h1.5a1.5 1.5 0 0 0 1.5-1.5V9.75"></path></svg>
+  <span>Hammer</span>
 </a>
 
 <a href="./gavel" class="icon-card" title="gavel, moderation, ruling, auction, enforcement, policy decision">
@@ -1788,9 +2778,24 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
   <span>Construction Barrier</span>
 </a>
 
+<a href="./lifebuoy" class="icon-card" title="lifebuoy, support, help, rescue, safety, customer service">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0ZM8.625 12a3.375 3.375 0 1 0 6.75 0a3.375 3.375 0 1 0 -6.75 0ZM13.15 8.83L15.08 3.54M15.17 13.15L20.46 15.08M10.85 15.17L8.92 20.46M8.83 10.85L3.54 8.92"></path></svg>
+  <span>Lifebuoy</span>
+</a>
+
 <a href="./crown" class="icon-card" title="crown, premium, vip, pro plan, membership tier, exclusive access">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l4.5 5.25L12 3l4.5 8.25L21 6l-2.25 12H5.25L3 6ZM5.25 21h13.5"></path></svg>
   <span>Crown</span>
+</a>
+
+<a href="./shirt" class="icon-card" title="shirt, clothing, t-shirt, apparel, fashion, wear">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.25 3 2.25 6.75l2.25 4.5 2.25-1.125V21h10.5V10.125l2.25 1.125 2.25-4.5L15.75 3a3.75 3.75 0 0 1-7.5 0Z"></path></svg>
+  <span>Shirt</span>
+</a>
+
+<a href="./glasses" class="icon-card" title="glasses, eyewear, vision, spectacles, reading, optical">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 8.25h2.25a3 3 0 0 1 3 3v1.5a3 3 0 0 1 -3 3h-2.25a3 3 0 0 1 -3 -3v-1.5a3 3 0 0 1 3 -3ZM16.5 8.25h2.25a3 3 0 0 1 3 3v1.5a3 3 0 0 1 -3 3h-2.25a3 3 0 0 1 -3 -3v-1.5a3 3 0 0 1 3 -3ZM10.5 10.875a2.25 2.25 0 0 1 3 0"></path></svg>
+  <span>Glasses</span>
 </a>
 
 <a href="./stethoscope" class="icon-card" title="stethoscope, healthcare, diagnostics, medical consultation, clinical, patient care">
@@ -1801,6 +2806,26 @@ Setelah anda menemui ikon yang diperlukan, gunakannya seperti ini:
 <a href="./pill" class="icon-card" title="pill, medication, prescription, pharmacy, dose, medicine">
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.25 3.75a4.243 4.243 0 0 1 6 6L9.75 20.25a4.243 4.243 0 0 1-6-6l10.5-10.5ZM9 9l6 6"></path></svg>
   <span>Pill</span>
+</a>
+
+<a href="./syringe" class="icon-card" title="syringe, injection, vaccine, medical, needle, immunization">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.25 2.25l4.5 4.5M19.5 4.5l-3.375 3.375M12.75 4.5l6.75 6.75M14.25 6l-9 9v3.75H9l9-9M5.25 18.75l-3 3M11.25 9l1.5 1.5M8.25 12l1.5 1.5"></path></svg>
+  <span>Syringe</span>
+</a>
+
+<a href="./first-aid-kit" class="icon-card" title="first-aid-kit, medical, emergency, health, rescue, treatment">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.75h15a2.25 2.25 0 0 1 2.25 2.25v9a2.25 2.25 0 0 1 -2.25 2.25h-15a2.25 2.25 0 0 1 -2.25 -2.25v-9a2.25 2.25 0 0 1 2.25 -2.25ZM8.25 6.75v-1.5A2.25 2.25 0 0 1 10.5 3h3a2.25 2.25 0 0 1 2.25 2.25v1.5M12 10.5v6M9 13.5h6"></path></svg>
+  <span>First Aid Kit</span>
+</a>
+
+<a href="./heart-pulse" class="icon-card" title="heart-pulse, heartbeat, health, cardiology, vital signs, medical">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.63 16.1C9.13 18.73 12 20.25 12 20.25C12 20.25 21 15.47 21 8.25C21 5.77 18.9 3.75 16.31 3.75C14.38 3.75 12.72 4.88 12 6.48C11.29 4.88 9.62 3.75 7.69 3.75C5.1 3.75 3 5.76 3 8.25C3 8.82 3.06 9.37 3.16 9.9M2.25 13h4.5l2.25-3.75 3 6 1.5-2.25h2.25"></path></svg>
+  <span>Heart Pulse</span>
+</a>
+
+<a href="./tooth" class="icon-card" title="tooth, dental, dentist, teeth, oral care, health">
+  <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.25c-1.5-.9-2.7-1.5-4.125-1.5-2.7 0-4.125 2.1-4.125 4.875 0 2.25 1.2 3.75 1.5 6 .3 2.4.6 5.625 2.25 5.625 2.1 0 1.2-6 4.5-6s2.4 6 4.5 6c1.65 0 1.95-3.225 2.25-5.625.3-2.25 1.5-3.75 1.5-6 0-2.775-1.425-4.875-4.125-4.875-1.425 0-2.625.6-4.125 1.5Z"></path></svg>
+  <span>Tooth</span>
 </a>
 
 </div>

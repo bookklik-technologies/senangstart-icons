@@ -1,0 +1,63 @@
+---
+title: Cloud Slash
+---
+
+# Cloud Slash
+
+<div style="display: flex; justify-content: center; padding: 2rem; background: var(--vp-c-bg-soft); border-radius: 8px; margin: 1rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.28 19.13H6.75A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 7.05 7.9M10.87 6.49A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 21.47 17.09M3 3l18 18"></path></svg>
+</div>
+
+## Penggunaan
+
+### Dengan Komponen Web
+
+```html
+<ss-icon icon="cloud-slash"></ss-icon>
+```
+
+### Dengan tag ikon
+
+```html
+<i class="ss ss-cloud-slash"></i>
+```
+
+### Dengan ketebalan garisan tersuai
+
+```html
+<ss-icon icon="cloud-slash" thickness="1.2"></ss-icon>
+```
+
+### Node.js
+
+```javascript
+const icons = require('@bookklik/senangstart-icons/icons');
+const svg = icons['cloud-slash'];
+console.log(svg);
+```
+
+## Butiran Ikon
+
+| Ciri | Nilai |
+|------|-------|
+| **Nama** | Cloud Slash |
+| **Slug** | `cloud-slash` |
+| **Tag** | `cloud-slash`, `offline`, `not synced`, `disconnected`, `no cloud` |
+
+## Laluan SVG
+
+```
+M18.28 19.13H6.75A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 7.05 7.9M10.87 6.49A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 21.47 17.09M3 3l18 18
+```
+
+## SVG Mentah
+
+```html
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18.28 19.13H6.75A4.5 4.5 0 0 1 3.77 11.25A3.75 3.75 0 0 1 7.05 7.9M10.87 6.49A6 6 0 0 1 20.55 13.17A3.38 3.38 0 0 1 21.47 17.09M3 3l18 18"></path>
+</svg>
+```
+
+---
+
+[← Kembali ke Pustaka Ikon](/ms/icons/)

@@ -2,7 +2,7 @@
 
 Curated Starter icons designed for web projects.
 
-Version: 1.0.17
+Version: 1.1.0
 License: MIT
 
 ## Usage
@@ -56,7 +56,7 @@ License: MIT
    <i class="ss ss-icon-slug"></i>
    ```
 
-## Available Icons (357)
+## Available Icons (562)
 
 Format: Icon Name (`slug`) - Tags
 
@@ -80,6 +80,14 @@ Format: Icon Name (`slug`) - Tags
 - Arrow Right (`arrow-right`) - forward, next, direction, point, east, proceed, arrow-right
 - Arrow Up (`arrow-up`) - top, direction, point, north, ascend, upload, arrow-up
 - Arrow Down (`arrow-down`) - bottom, direction, point, south, descend, download, arrow-down
+- Arrow Up Right (`arrow-up-right`) - arrow-up-right, diagonal, external, outgoing, sent, navigate
+- Arrow Down Left (`arrow-down-left`) - arrow-down-left, diagonal, incoming, received, deposit, navigate
+- Arrow Up Left (`arrow-up-left`) - arrow-up-left, diagonal, back, corner, navigate
+- Arrow Down Right (`arrow-down-right`) - arrow-down-right, diagonal, corner, next, navigate
+- Arrow Up Circle (`arrow-up-circle`) - arrow-up-circle, upload, scroll to top, increase, button, navigate
+- Arrow Down Circle (`arrow-down-circle`) - arrow-down-circle, download, scroll down, decrease, button, navigate
+- Arrow Left Circle (`arrow-left-circle`) - arrow-left-circle, back, previous, return, button, navigate
+- Arrow Right Circle (`arrow-right-circle`) - arrow-right-circle, next, continue, proceed, button, navigate
 - Arrow Long Left (`arrow-long-left`) - back, previous, direction, pointer, west, arrow-long-left
 - Arrow Long Right (`arrow-long-right`) - forward, next, direction, pointer, east, arrow-long-right
 - Arrow Long Up (`arrow-long-up`) - top, direction, pointer, north, arrow-long-up
@@ -89,6 +97,8 @@ Format: Icon Name (`slug`) - Tags
 - Arrow Rotate Ccw (`arrow-rotate-ccw`) - rotate, undo, back, return, counter-clockwise, revert, arrow-rotate-ccw
 - Rotate Add (`rotate-add`) - rotate, arrow-rotate-add, add, increase, rotation, rotate-add
 - Rotate Minus (`rotate-minus`) - rotate, rotate-minus
+- Undo (`undo`) - undo, revert, back, history, edit, restore
+- Redo (`redo`) - redo, repeat, forward, history, edit, reapply
 - Arrow Top Right On Square (`arrow-top-right-on-square`) - external, link, open, export, new tab, share, arrow-top-right-on-square
 - Arrow Left On Rectangle (`arrow-left-on-rectangle`) - logout, exit, signout, leave, door, legacy, arrow-left-on-rectangle
 - Arrow Right On Rectangle (`arrow-right-on-rectangle`) - login, enter, signin, join, access, door, legacy, arrow-right-on-rectangle
@@ -118,6 +128,9 @@ Format: Icon Name (`slug`) - Tags
 - Alert (`alert`) - warning, danger, notification, popup, window, modal, dialog, alert, senangwebs, sw-modals
 - Check Circle (`check-circle`) - success, complete, confirm, approve, valid, tick, done, check-circle
 - X Circle (`x-circle`) - error, failure, reject, invalid, cancel, close, x-circle
+- Plus Circle (`plus-circle`) - plus-circle, add, create, new, increase, insert
+- Minus Circle (`minus-circle`) - minus-circle, remove, subtract, decrease, collapse, exclude
+- Ban (`ban`) - ban, block, forbidden, prohibited, not allowed, restrict
 - Exclamation Circle (`exclamation-circle`) - error, warning, alert, attention, problem, exclamation-circle
 - Exclamation Triangle (`exclamation-triangle`) - warning, danger, caution, risk, hazard, exclamation-triangle
 - Information Circle (`information-circle`) - help, details, info, about, hint, guide, information-circle
@@ -125,16 +138,28 @@ Format: Icon Name (`slug`) - Tags
 - Bell (`bell`) - notification, alert, alarm, reminder, ring, bell, senangwebs, prompt, sw-notices
 - Bell Alert (`bell-alert`) - notification, alert, alarm, active, urgent, reminder, bell-alert
 - Bell Slash (`bell-slash`) - mute, notification, silent, alarm off, do not disturb, bell-slash
+- Bell Plus (`bell-plus`) - bell-plus, add alert, subscribe, notification, reminder
+- Bell Minus (`bell-minus`) - bell-minus, remove alert, unsubscribe, notification, reminder
+- Bell Check (`bell-check`) - bell-check, subscribed, read, notification, confirmed
+- Bell Snooze (`bell-snooze`) - bell-snooze, sleep, do not disturb, pause, notification, quiet
 - Eye (`eye`) - view, show, visible, watch, see, reveal, eye
 - Eye Slash (`eye-slash`) - hide, invisible, password, conceal, blind, off, eye-slash
 - Star (`star`) - favorite, rating, like, review, bookmark, featured, star
+- Star Half (`star-half`) - star-half, rating, review, half, score, favorite
+- Star Slash (`star-slash`) - star-slash, unfavorite, remove rating, unstar, off
 - Heart (`heart`) - like, love, favorite, save, health, romance, heart
+- Heart Plus (`heart-plus`) - heart-plus, add favorite, like, wishlist, save, health
+- Heart Minus (`heart-minus`) - heart-minus, remove favorite, unlike, wishlist, unsave
+- Heart Broken (`heart-broken`) - heart-broken, breakup, sad, unlike, lost, emotion
+- Heart Slash (`heart-slash`) - heart-slash, unlike, remove favorite, dislike, off
 - Flag (`flag`) - report, country, goal, mark, banner, finish, flag
 - Tabs (`tabs`) - browser, ui, navigation, group, folder, tabs, senangwebs, sw-herd
 - Window (`window`) - browser, app, ui, program, application, window
 - Carousel (`carousel`) - slider, gallery, images, swipe, carousel, senangwebs, sw-frame
 - Reel (`reel`) - video, movie, film, tape, cinema, reel, senangwebs, sw-reel
 - Container (`container`) - container, box, center, layout, design
+- Columns (`columns`) - columns, layout, split, grid, three columns, view
+- Rows (`rows`) - rows, layout, split, grid, three rows, view
 - Grid (`grid`) - layout, view, table, cells, pattern, grid
 - Tic Tac Toe (`tic-tac-toe`) - layout, view, game, grid, tic-tac-toe
 - Layout (`layout`) - dashboard, ui, grid, interface, sidebar, template, layout
@@ -144,47 +169,82 @@ Format: Icon Name (`slug`) - Tags
 - Sliders Horizontal (`sliders-horizontal`) - settings, filters, adjust, levels, controls, sliders-horizontal
 - Sliders Vertical (`sliders-vertical`) - settings, filters, adjust, levels, controls, sliders-vertical
 - Funnel (`funnel`) - filter, refine, results, search, table, funnel
+- Funnel X Mark (`funnel-x-mark`) - funnel-x-mark, clear filter, reset, remove filter, refine
 - Checkbox Unchecked (`checkbox-unchecked`) - checkbox, unchecked, unselected, empty, form, selection, checkbox-unchecked
 - Checkbox Checked (`checkbox-checked`) - checkbox, checked, selected, tick, form, selection, checkbox-checked
+- Checkbox Indeterminate (`checkbox-indeterminate`) - checkbox-indeterminate, partial, mixed, some selected, form, input
 - Radio Unchecked (`radio-unchecked`) - radio, unchecked, unselected, option, form, choice, radio-unchecked
 - Radio Checked (`radio-checked`) - radio, checked, selected, option, form, choice, radio-checked
 - Toggle Off (`toggle-off`) - toggle, switch, off, disabled, setting, false, toggle-off
 - Toggle On (`toggle-on`) - toggle, switch, on, enabled, setting, true, toggle-on
 - Kanban (`kanban`) - kanban, board, tasks, workflow, project, columns
 - List Numbered (`list-numbered`) - list, numbered, ordered, ranking, text, format, list-numbered
+- List Bullet (`list-bullet`) - list-bullet, unordered list, bullets, items, menu, text
+- Checklist (`checklist`) - checklist, todo, tasks, list, done, progress
 - Tree View (`tree-view`) - tree, hierarchy, nested, navigation, directory, structure, tree-view
 - Drag Handle (`drag-handle`) - drag, handle, grip, reorder, move, sortable, drag-handle
 - Progress Steps (`progress-steps`) - steps, stepper, progress, wizard, onboarding, workflow, progress-steps
+- Loader (`loader`) - loader, loading, spinner, wait, progress, processing
 - Text Input (`text-input`) - input, text field, form, typing, caret, textbox, text-input
 - Dropdown Menu (`dropdown-menu`) - dropdown, select menu, combobox, expanded options, form control, dropdown-menu
 - User (`user`) - person, profile, account, member, avatar, admin, human, user
 - User Circle (`user-circle`) - person, profile, account, portrait, avatar, user-circle
 - User Plus (`user-plus`) - add user, register, signup, new member, invite, friend, user-plus
 - User Minus (`user-minus`) - remove user, delete account, unfriend, block, user-minus
+- User Check (`user-check`) - user-check, verified, approved, member, follow, account
+- User X Mark (`user-x-mark`) - user-x-mark, blocked, remove, reject, ban user, account
+- User Slash (`user-slash`) - user-slash, blocked, no access, deactivated, ban user, account
 - User Group (`user-group`) - people, team, community, audience, staff, members, user-group
 - Users (`users`) - people, team, community, public, clients, users
+- Face Smile (`face-smile`) - face-smile, happy, emoji, emotion, satisfied, reaction, feedback
+- Face Frown (`face-frown`) - face-frown, sad, emoji, emotion, unhappy, reaction, feedback
+- Face Neutral (`face-neutral`) - face-neutral, meh, emoji, emotion, indifferent, reaction, feedback
+- Face Laugh (`face-laugh`) - face-laugh, grin, emoji, emotion, joy, reaction, feedback
+- Face Wink (`face-wink`) - face-wink, playful, emoji, emotion, joke, reaction
+- Face Surprised (`face-surprised`) - face-surprised, shocked, wow, emoji, emotion, reaction
+- Face Angry (`face-angry`) - face-angry, mad, upset, emoji, emotion, reaction
 - Lock Closed (`lock-closed`) - secure, password, private, protect, auth, login, lock-closed
 - Lock Open (`lock-open`) - unlock, public, access, insecure, logout, lock-open
 - Key (`key`) - password, access, secure, admin, unlock, token, key
+- Password (`password`) - password, pin, passcode, login, security, credentials, input
+- Shield (`shield`) - shield, security, protection, safe, privacy, defense
 - Shield Check (`shield-check`) - secure, safe, verified, protected, antivirus, shield-check
 - Shield Exclamation (`shield-exclamation`) - danger, warning, security, risk, unsecured, shield-exclamation
+- Shield Plus (`shield-plus`) - shield-plus, add protection, security, medical, insurance
+- Shield Minus (`shield-minus`) - shield-minus, remove protection, security, reduce, privacy
+- Shield X Mark (`shield-x-mark`) - shield-x-mark, unprotected, blocked, threat, security
+- Shield Slash (`shield-slash`) - shield-slash, disabled protection, insecure, security off, vulnerable
 - Hand Thumb Up (`hand-thumb-up`) - like, approve, good, yes, agree, vote, hand-thumb-up
 - Hand Thumb Down (`hand-thumb-down`) - dislike, reject, bad, no, disagree, vote, hand-thumb-down
 - Hand (`hand`) - hand, pointer, select, palm, open, click, human, gesture
 - Hand Grab (`hand-grab`) - hand, grab, clenched, fist, drag, hold, select, gesture, hand-grab
 - Accessibility (`accessibility`) - accessibility, a11y, universal access, inclusive, assistive, preferences
 - Fingerprint (`fingerprint`) - fingerprint, biometric, authentication, identity, touch id, verification
+- Scan Face (`scan-face`) - scan-face, face id, biometric, recognition, authentication, unlock
 - Identification Card (`identification-card`) - identification card, id card, identity document, employee badge, member credentials, verification document, identification-card
 - Envelope (`envelope`) - mail, email, message, contact, letter, inbox, send, receive, envelope
 - Envelope Open (`envelope-open`) - mail, email, read, newsletter, draft, envelope-open
+- Envelope Plus (`envelope-plus`) - envelope-plus, compose, new email, invite, message, mail
+- Envelope Minus (`envelope-minus`) - envelope-minus, remove email, unsubscribe, message, mail
+- Envelope Check (`envelope-check`) - envelope-check, email sent, verified, delivered, message, mail
+- Envelope X Mark (`envelope-x-mark`) - envelope-x-mark, email failed, bounced, unsubscribe, message, mail
+- Reply (`reply`) - reply, respond, answer, email, message, return
 - Chat Bubble Left (`chat-bubble-left`) - message, comment, talk, text, sms, feedback, dialog, chat-bubble-left
 - Chat Bubble Left Ellipsis (`chat-bubble-left-ellipsis`) - message, comment, typing, waiting, loading, chat-bubble-left-ellipsis
+- Chat Bubble Left Plus (`chat-bubble-left-plus`) - chat-bubble-left-plus, new message, start chat, comment, add reply
+- Chat Bubble Left Check (`chat-bubble-left-check`) - chat-bubble-left-check, resolved, answered, comment, message, approved
+- Chat Bubble Left X Mark (`chat-bubble-left-x-mark`) - chat-bubble-left-x-mark, end chat, delete comment, message, dismiss
+- Chat Bubble Left Question Mark (`chat-bubble-left-question-mark`) - chat-bubble-left-question-mark, faq, help, ask, support, inquiry
 - Chat Bubble Right (`chat-bubble-right`) - message, comment, talk, reply, response, chat-bubble-right
 - Chat Bubble Right Ellipsis (`chat-bubble-right-ellipsis`) - message, comment, typing, response, active, chat-bubble-right-ellipsis
 - Chat Bubble Left Right (`chat-bubble-left-right`) - conversation, exchange, discussion, interview, forum, chat-bubble-left-right
 - Phone (`phone`) - call, contact, mobile, telephone, support, dial, hotline, phone
 - Phone Incoming (`phone-incoming`) - phone-incoming, incoming call, receive call, answer, phone
+- Phone Outgoing (`phone-outgoing`) - phone-outgoing, call, dial, outbound, telephone, contact
 - Phone X Mark (`phone-x-mark`) - reject call, decline call, end call, hang up, phone, phone-x-mark
+- Phone Slash (`phone-slash`) - phone-slash, mute call, no calls, hang up, unavailable, telephone
+- Address Book (`address-book`) - address-book, contacts, directory, people, phonebook, address
+- Broadcast (`broadcast`) - broadcast, live, stream, signal, radio, podcast, transmit
 - Paper Airplane (`paper-airplane`) - send, message, submit, mail, outgoing, paper plane, paper-airplane
 - Share (`share`) - share, social, send, distribute, connect
 - Link (`link`) - url, hyperlink, chain, connect, insert link, copy link, link
@@ -197,12 +257,20 @@ Format: Icon Name (`slug`) - Tags
 - Pause Circle (`pause-circle`) - stop, media, hold, player, pause-circle
 - Stop (`stop`) - media, video, end, terminate, halt, stop
 - Stop Circle (`stop-circle`) - stop, media, hold, player, stop-circle
+- Skip Back (`skip-back`) - skip-back, previous, track, media, start, player
+- Skip Forward (`skip-forward`) - skip-forward, next, track, media, end, player
+- Rewind (`rewind`) - rewind, backward, media, player, seek, back
+- Fast Forward (`fast-forward`) - fast-forward, media, player, seek, speed, skip
 - Speaker Wave (`speaker-wave`) - sound, volume, audio, noise, listen, speaker-wave
+- Speaker Low (`speaker-low`) - speaker-low, volume down, quiet, sound, audio, one wave
 - Speaker X Mark (`speaker-x-mark`) - mute, silent, audio, off, quiet, speaker-x-mark
 - Microphone (`microphone`) - record, audio, voice, speech, podcast, microphone
 - Microphone Mute (`microphone-mute`) - mute, silent, voice, off, disabled, microphone-mute
 - Video Camera (`video-camera`) - movie, film, record, cinema, camcorder, meeting, video-camera
+- Video Camera Slash (`video-camera-slash`) - video-camera-slash, camera off, stop video, meeting, no recording
+- Film (`film`) - film, movie, cinema, video, reel, entertainment
 - Camera (`camera`) - photo, picture, image, capture, snapshot, camera
+- Camera Slash (`camera-slash`) - camera-slash, no photos, camera off, disabled, privacy
 - Photo (`photo`) - image, picture, gallery, media, landscape, photo, senangwebs, lightbox, sw-gallery
 - Panorama (`panorama`) - image, picture, wide, view, landscape, panorama, senangwebs, vr, sw-tour
 - Musical Note (`musical-note`) - audio, song, sound, melody, tune, musical-note
@@ -210,8 +278,14 @@ Format: Icon Name (`slug`) - Tags
 - Audio Waveform (`audio-waveform`) - audio waveform, waveform, sound signal, voice activity, audio editor, recording level, audio-waveform
 - Headphones (`headphones`) - headphones, audio output, listening, headphone device, audio monitoring, personal audio
 - Shuffle (`shuffle`) - shuffle, randomize, random order, playlist shuffle, mix, random selection
+- Repeat (`repeat`) - repeat, loop, replay, cycle, media, playlist
+- Repeat Once (`repeat-once`) - repeat-once, repeat one, loop, single, track, media
 - Code (`code`) - coding, programming, developer, syntax, script, dev, code
+- Braces (`braces`) - braces, json, code, object, curly brackets, developer
 - Console (`console`) - terminal, cli, command, prompt, system, admin, console
+- Git Branch (`git-branch`) - git-branch, version control, repository, fork, source code, developer
+- Git Merge (`git-merge`) - git-merge, version control, repository, combine, source code, developer
+- Git Pull Request (`git-pull-request`) - git-pull-request, version control, repository, code review, contribute, developer
 - Regex (`regex`) - regex, regular expression, pattern matching, advanced search, text pattern, validation rule
 - Function (`function`) - function, computed field, formula, expression, calculation rule, derived value
 - Sigma (`sigma`) - sigma, sum, aggregate, total, summation, spreadsheet formula
@@ -219,10 +293,13 @@ Format: Icon Name (`slug`) - Tags
 - Computer Laptop (`computer-laptop`) - device, macbook, pc, tech, screen, computer-laptop
 - Computer Code (`computer-code`) - develop, program, syntax, developer, screen, computer-code, senangwebs, code, sw-one
 - Computer Desktop (`computer-desktop`) - monitor, screen, pc, imac, display, workstation, computer-desktop
+- Television (`television`) - television, tv, smart tv, flat screen, display, streaming, entertainment
+- Television Retro (`television-retro`) - television-retro, tv, old tv, vintage, classic, crt, broadcast
 - Device Phone Mobile (`device-phone-mobile`) - iphone, smartphone, cell, screen, app, device-phone-mobile, senangwebs, sw-roll
 - Device Tablet (`device-tablet`) - ipad, kindle, reader, screen, mobile, device-tablet
 - Device Unfold (`device-unfold`) - device-unfold, unfold, unfolded, foldable, folding phone, folding screen, dual screen, smartphone, hinge, mobile, device
 - Device Fold (`device-fold`) - device-fold, fold, folded, foldable, folding phone, smartphone, hinge, mobile, device
+- Smartwatch (`smartwatch`) - smartwatch, watch, wearable, time, fitness, device
 - Keyboard (`keyboard`) - keyboard, typing, input, shortcuts, hotkeys, keys
 - Command (`command`) - command, shortcut, hotkey, modifier, mac, keyboard
 - Enter (`enter`) - enter, return, submit, confirm, keyboard, shortcut
@@ -232,29 +309,57 @@ Format: Icon Name (`slug`) - Tags
 - Battery 10 (`battery-10`) - power, low, charge, status, battery-10
 - Battery 50 (`battery-50`) - power, half, medium, charge, status, battery-50
 - Battery 100 (`battery-100`) - power, full, complete, charged, status, energy, battery-100
+- Battery Charging (`battery-charging`) - battery-charging, power, charge, energy, plugged in, device
+- Battery Exclamation (`battery-exclamation`) - battery-exclamation, battery warning, low power, critical, alert, device
 - Qr Code (`qr-code`) - scan, code, link, barcode, reader, qr-code
 - Wifi (`wifi`) - internet, connection, network, signal, online, wifi
 - Wifi Slash (`wifi-slash`) - offline, disconnected, no internet, network, signal, wifi off, wifi-slash
+- Signal (`signal`) - signal, network, reception, cellular, strength, bars
+- Signal Slash (`signal-slash`) - signal-slash, no signal, no reception, offline, disconnected, network
+- Satellite Dish (`satellite-dish`) - satellite-dish, antenna, receiver, communication, broadcast, space
 - Vr (`vr`) - virtual reality, glasses, game, headset, metaverse, vr
 - AR (`ar`) - augmented reality, 3d, cube, virtual, model, ar
 - Robot (`robot`) - bot, ai, automation, toy, android, machine, robot
 - Chatbot (`chatbot`) - bot, ai, support, chat, assistant, chatbot, senangwebs, sw-chatbot
 - Server Rack (`server-rack`) - server, hosting, infrastructure, backend, rack, deployment, server-rack
+- Database (`database`) - database, storage, data, sql, server, backend
+- Hard Drive (`hard-drive`) - hard-drive, disk, storage, hdd, ssd, drive
+- Sitemap (`sitemap`) - sitemap, hierarchy, structure, organization, tree, navigation
 - Plug (`plug`) - plug, connect integration, connector, power cable, socket, hardware
 - Power (`power`) - power, shutdown, restart device, standby, start session, power button
 - RSS (`rss`) - rss, feed, syndication, subscribe, updates, news feed
 - Microchip (`microchip`) - microchip, cpu, processor, compute, chip, hardware resources
 - Bug (`bug`) - bug, debug, issue report, defect, software error, developer tools
 - Bluetooth (`bluetooth`) - bluetooth, wireless pairing, paired device, short range connection, bluetooth settings, connect device
+- Bluetooth Slash (`bluetooth-slash`) - bluetooth-slash, bluetooth off, disconnected, wireless, unpaired
 - USB (`usb`) - usb, usb device, wired connection, peripheral connection, data port, usb settings
 - Document (`document`) - file, paper, page, sheet, record, document
 - Document Text (`document-text`) - file, paper, page, content, article, document-text
+- Document Plus (`document-plus`) - document-plus, add file, new document, create, page, upload
+- Document Check (`document-check`) - document-check, approved file, verified, complete, page, signed
+- Document Minus (`document-minus`) - document-minus, remove file, delete page, exclude, file
+- Document X Mark (`document-x-mark`) - document-x-mark, rejected file, invalid, delete, error, file
+- Document Arrow Up (`document-arrow-up`) - document-arrow-up, upload file, import, submit, send, file
+- Document Arrow Down (`document-arrow-down`) - document-arrow-down, download file, export, save, file
+- Document Code (`document-code`) - document-code, source file, script, html, developer, file
+- Document Chart Bar (`document-chart-bar`) - document-chart-bar, report, analytics, statistics, data, file
+- Document Magnifying Glass (`document-magnifying-glass`) - document-magnifying-glass, search file, find, inspect, preview, file
 - Document Duplicate (`document-duplicate`) - copy, clone, file, replicate, multiple, document-duplicate
 - Folder (`folder`) - directory, organize, file, archive, group, folder
 - Folder Open (`folder-open`) - directory, organize, file, browse, folder-open, senangwebs, sw-unfold
 - Folder Plus (`folder-plus`) - add folder, new directory, create folder, organize, folder-plus
 - Folder minus (`folder-minus`) - remove folder, delete directory, subtract folder, folder-minus
+- Folder Check (`folder-check`) - folder-check, approved, complete, synced, directory
+- Folder X Mark (`folder-x-mark`) - folder-x-mark, delete folder, remove, invalid, directory
+- Folder Arrow Up (`folder-arrow-up`) - folder-arrow-up, upload folder, import, send, directory
+- Folder Arrow Down (`folder-arrow-down`) - folder-arrow-down, download folder, export, save, directory
+- Folder Code (`folder-code`) - folder-code, source, project, repository, developer, directory
 - Clipboard (`clipboard`) - copy, paste, board, notes, tasks, survey, clipboard, senangwebs, sw-jot
+- Clipboard Plus (`clipboard-plus`) - clipboard-plus, add to clipboard, new task, paste, copy
+- Clipboard Minus (`clipboard-minus`) - clipboard-minus, remove from clipboard, task, paste, copy
+- Clipboard Check (`clipboard-check`) - clipboard-check, copied, task done, complete, survey, inspection
+- Clipboard X Mark (`clipboard-x-mark`) - clipboard-x-mark, clear clipboard, failed, rejected, task
+- Clipboard List (`clipboard-list`) - clipboard-list, tasks, survey, checklist, form, report
 - Clipboard Document Check (`clipboard-document-check`) - checklist, task, done, audit, inventory, clipboard-document-check
 - Paper Clip (`paper-clip`) - attach, file, link, office, paper-clip
 - Archive Box (`archive-box`) - store, history, backup, inventory, storage, archive-box
@@ -262,7 +367,15 @@ Format: Icon Name (`slug`) - Tags
 - Book Open (`book-open`) - read, learn, library, study, education, book-open, senangwebs, sw-story
 - Book Close (`book-close`) - read, learn, library, notebook, journal, book-close
 - Book Stacked (`book-stacked`) - read, learn, library, pile, education, book-stacked
+- Newspaper (`newspaper`) - newspaper, news, article, press, media, publication
+- Sticky Note (`sticky-note`) - sticky-note, memo, reminder, note, post it, annotation
+- Signature (`signature`) - signature, sign, autograph, contract, agreement, handwriting
 - Bookmark (`bookmark`) - save, favorite, tag, marker, read later, bookmark
+- Bookmark Plus (`bookmark-plus`) - bookmark-plus, add bookmark, save, read later, favorite
+- Bookmark Minus (`bookmark-minus`) - bookmark-minus, remove bookmark, unsave, favorite
+- Bookmark Check (`bookmark-check`) - bookmark-check, saved, bookmarked, favorite, done
+- Bookmark X Mark (`bookmark-x-mark`) - bookmark-x-mark, delete bookmark, unsave, clear
+- Bookmark Slash (`bookmark-slash`) - bookmark-slash, unbookmark, unsave, disabled, off
 - Printer (`printer`) - print, document, receipt, paper, office, printer
 - Calendar (`calendar`) - date, schedule, time, event, plan, month, year, calendar
 - Calendar Plus (`calendar-plus`) - date, schedule, time, calendar, add, new event, create, plus, calendar-plus
@@ -275,11 +388,27 @@ Format: Icon Name (`slug`) - Tags
 - Hourglass 80 (`hourglass-80`) - time, wait, loading, almost done, pending, hourglass-80
 - Hourglass 100 (`hourglass-100`) - time, wait, loading, done, finished, complete, hourglass-100
 - Clock (`clock`) - time, watch, schedule, duration, timer, clock, senangwebs, sw-epoch
+- Clock Plus (`clock-plus`) - clock-plus, add time, schedule, extend, overtime
+- Clock Check (`clock-check`) - clock-check, on time, scheduled, completed, attendance
+- Alarm Clock (`alarm-clock`) - alarm-clock, alarm, wake up, reminder, time, morning
+- Stopwatch (`stopwatch`) - stopwatch, timer, countdown, speed, lap, sport
 - Time Reset (`time-reset`) - undo, history, restore, backwards, rewind, time-reset
 - Shopping Cart (`shopping-cart`) - buy, checkout, store, retail, ecommerce, shopping-cart
+- Shopping Cart Plus (`shopping-cart-plus`) - shopping-cart-plus, add to cart, buy, shop, purchase, ecommerce
+- Shopping Cart Minus (`shopping-cart-minus`) - shopping-cart-minus, remove from cart, shop, reduce, ecommerce
+- Shopping Cart Check (`shopping-cart-check`) - shopping-cart-check, order placed, checkout, purchased, ecommerce
+- Shopping Cart X Mark (`shopping-cart-x-mark`) - shopping-cart-x-mark, empty cart, clear cart, cancel order, ecommerce
 - Shopping Bag (`shopping-bag`) - buy, checkout, store, mall, retail, shopping-bag
+- Shopping Bag Plus (`shopping-bag-plus`) - shopping-bag-plus, add to bag, buy, shop, ecommerce
+- Shopping Bag Minus (`shopping-bag-minus`) - shopping-bag-minus, remove from bag, shop, ecommerce
+- Shopping Bag Check (`shopping-bag-check`) - shopping-bag-check, order placed, purchased, checkout, ecommerce
+- Shopping Bag X Mark (`shopping-bag-x-mark`) - shopping-bag-x-mark, cancel order, empty bag, shop, ecommerce
 - Basket (`basket`) - buy, checkout, store, market, grocery, basket, senangwebs, cart, shop, sw-buy
 - Credit Card (`credit-card`) - payment, money, purchase, debit, plastic, credit-card
+- Credit Card Plus (`credit-card-plus`) - credit-card-plus, add card, payment method, bank, billing
+- Credit Card Check (`credit-card-check`) - credit-card-check, payment successful, paid, approved, billing
+- Credit Card X Mark (`credit-card-x-mark`) - credit-card-x-mark, payment failed, declined, expired, billing
+- Receipt (`receipt`) - receipt, invoice, bill, payment, transaction, purchase
 - Banknotes (`banknotes`) - money, cash, payment, bill, finance, banknotes
 - Currency Dollar (`currency-dollar`) - money, price, cost, usd, cash, finance, currency-dollar
 - Currency Euro (`currency-euro`) - money, price, cost, eur, cash, finance, currency-euro
@@ -290,13 +419,28 @@ Format: Icon Name (`slug`) - Tags
 - Barcode (`barcode`) - barcode, sku, inventory, product code, scan product, retail label
 - Tag (`tag`) - tag, label, category, taxonomy, product label, metadata
 - Ticket (`ticket`) - ticket, coupon, voucher, admission, event pass, redemption
+- Package (`package`) - package, parcel, box, delivery, shipping, order
+- Package Check (`package-check`) - package-check, delivered, received, shipped, order, parcel
+- Package X Mark (`package-x-mark`) - package-x-mark, delivery failed, returned, cancelled, order, parcel
 - Wallet (`wallet`) - wallet, digital wallet, balance, payment account, stored value, billing
 - Coins (`coins`) - coins, credits, tokens, loyalty points, cash balance, currency amount
+- Piggy Bank (`piggy-bank`) - piggy-bank, savings, money, finance, deposit, budget
+- Safe (`safe`) - safe, vault, secure, valuables, deposit box, bank
+- Gem (`gem`) - gem, diamond, jewel, premium, precious, value
 - Bank (`bank`) - bank, banking, financial institution, bank transfer, treasury, finance
 - Storefront (`storefront`) - storefront, shop, merchant, seller dashboard, marketplace, retail store
 - Percent (`percent`) - percent, percentage, discount rate, tax rate, interest rate, commission
 - Calculator (`calculator`) - calculator, arithmetic, calculate, estimate, numeric keypad, pricing calculator
 - Office Building (`office-building`) - office building, company, organization, business address, enterprise, workplace, office-building
+- Hospital (`hospital`) - hospital, clinic, medical, healthcare, emergency, building
+- Factory (`factory`) - factory, industry, manufacturing, plant, production, building
+- Mosque (`mosque`) - mosque, masjid, surau, islam, prayer, worship, building
+- Tent (`tent`) - tent, camping, outdoor, shelter, travel, adventure
+- Door (`door`) - door, entrance, exit, room, entry, home
+- Bed (`bed`) - bed, bedroom, sleep, hotel, accommodation, furniture
+- Sofa (`sofa`) - sofa, couch, living room, furniture, lounge, seat
+- Lamp (`lamp`) - lamp, light, lighting, furniture, bedside, interior
+- Washing Machine (`washing-machine`) - washing-machine, laundry, clean, appliance, clothes, home
 - Presentation Chart Line (`presentation-chart-line`) - analytics, graph, stats, report, data, trends, presentation-chart-line
 - Presentation Media (`presentation-media`) - analytics, graph, screen, slide, projection, presentation-media, senangwebs, presentation, sw-deck
 - Whiteboard (`whiteboard`) - draw, present, board, stand, easel, whiteboard, senangwebs, vector, sw-whiteboard
@@ -313,6 +457,7 @@ Format: Icon Name (`slug`) - Tags
 - Draw Line (`draw-line`) - edit, write, draw, line, stroke, diagonal, draw-line
 - Draw Curve (`draw-curve`) - draw, curve, line, s-curve, spline, vector, bezier, draw-curve
 - Pencil (`pencil`) - edit, write, draw, modify, update, pencil
+- Pencil Square (`pencil-square`) - pencil-square, edit, compose, write, modify, form
 - Brush (`brush`) - brush, paint, draw, art, design, style, edit, creative, stroke, painting
 - Eraser (`eraser`) - delete, remove, clear, rub, cleanup, eraser
 - Crop (`crop`) - crop, trim, cut, resize, select, frame, boundary, image, edit
@@ -381,39 +526,99 @@ Format: Icon Name (`slug`) - Tags
 - Dodecahedron (`dodecahedron`) - shape, pentagon, 3d, d12, platonic, geometry, dodecahedron
 - Map (`map`) - location, travel, guide, navigation, place, map
 - Map Pin (`map-pin`) - location, marker, spot, point, destination, gps, map-pin
+- Map Pin Plus (`map-pin-plus`) - map-pin-plus, add location, new place, marker, address
+- Map Pin Minus (`map-pin-minus`) - map-pin-minus, remove location, place, marker, address
+- Map Pin Check (`map-pin-check`) - map-pin-check, arrived, visited, delivered, location, check in
+- Map Pin X Mark (`map-pin-x-mark`) - map-pin-x-mark, delete location, unavailable, marker, address
+- Map Pin Slash (`map-pin-slash`) - map-pin-slash, location off, no gps, privacy, disabled
 - Globe Alt (`globe-alt`) - world, internet, web, earth, network, global, globe-alt
+- Compass (`compass`) - compass, navigation, direction, explore, north, orientation
 - Truck (`truck`) - delivery, shipping, transport, vehicle, logistics, lorry, truck
 - Car (`car`) - car, vehicle, automobile, transport, travel, drive, road
+- Bus (`bus`) - bus, transport, coach, public transit, vehicle, travel
+- Bicycle (`bicycle`) - bicycle, bike, cycling, ride, transport, exercise
 - Sailboat (`sailboat`) - sailboat, boat, sail, sailing, water, sea, transport, travel
+- Marine Ship (`marine-ship`) - marine-ship, ship, cruise, ferry, vessel, sea, ocean, transport
+- Container Ship (`container-ship`) - container-ship, cargo, freight, shipping, logistics, vessel, port, transport
 - Train (`train`) - train, rail, railway, railroad, transport, travel, transit
+- Steam Train (`steam-train`) - steam-train, steam engine, locomotive, railway, heritage, vintage, rail, transport
+- Airplane (`airplane`) - airplane, flight, plane, travel, airport, aviation
+- Luggage (`luggage`) - luggage, suitcase, baggage, travel, trip, vacation
+- Fuel Pump (`fuel-pump`) - fuel-pump, petrol, gas station, petrol station, diesel, refuel
+- Parking (`parking`) - parking, car park, vehicle, lot, sign, transport
+- Traffic Light (`traffic-light`) - traffic-light, signal, stop, go, road, intersection
 - Route (`route`) - route, itinerary, directions, journey, origin destination, waypoints
 - Rocket (`rocket`) - rocket, launch, go live, product launch, deployment launch, startup
 - Anchor (`anchor`) - anchor, anchor link, section anchor, permalink target, document destination, jump target
 - Light Bulb (`light-bulb`) - idea, tip, solution, inspiration, lamp, light-bulb
+- Light Bulb Slash (`light-bulb-slash`) - light-bulb-slash, light off, no ideas, disabled, energy saving
 - Bolt (`bolt`) - energy, power, fast, lightning, flash, electric, bolt
+- Bolt Slash (`bolt-slash`) - bolt-slash, no power, flash off, power outage, disabled
 - Moon (`moon`) - dark mode, night, sleep, weather, crescent, moon
 - Sun (`sun`) - light mode, day, bright, weather, sunny, sun
+- Sunrise (`sunrise`) - sunrise, morning, dawn, subuh, weather, day
+- Sunset (`sunset`) - sunset, evening, dusk, maghrib, weather, night
 - Cloud (`cloud`) - weather, sky, overcast, upload, server, cloud
+- Cloud Check (`cloud-check`) - cloud-check, synced, saved, backup complete, uploaded, online
+- Cloud X Mark (`cloud-x-mark`) - cloud-x-mark, sync failed, upload error, offline, cancelled
+- Cloud Slash (`cloud-slash`) - cloud-slash, offline, not synced, disconnected, no cloud
+- Cloud Sun (`cloud-sun`) - cloud-sun, partly cloudy, weather, forecast, daytime
 - Cloud Arrow Up (`cloud-arrow-up`) - cloud, upload, backup, storage, sync, save, cloud-arrow-up
 - Cloud Arrow Down (`cloud-arrow-down`) - cloud, download, restore, storage, sync, receive, cloud-arrow-down
+- Cloud Rain (`cloud-rain`) - cloud-rain, weather, rainy, shower, forecast, monsoon
+- Cloud Snow (`cloud-snow`) - cloud-snow, snowing, winter, weather, forecast, cold
+- Cloud Bolt (`cloud-bolt`) - cloud-bolt, thunderstorm, lightning, storm, weather, forecast
 - Thunder (`thunder`) - weather, storm, lightning, rain, flash, thunder
+- Snowflake (`snowflake`) - snowflake, snow, winter, cold, freeze, weather
+- Wind (`wind`) - wind, weather, breeze, air, gust, blow
+- Umbrella (`umbrella`) - umbrella, rain, weather, protection, insurance, cover
+- Thermometer (`thermometer`) - thermometer, temperature, weather, fever, heat, measurement
+- Droplet (`droplet`) - droplet, water, liquid, drop, humidity, blood
+- Flame (`flame`) - flame, fire, hot, burn, trending, streak
+- Mountain (`mountain`) - mountain, peak, hiking, landscape, nature, summit
+- Tree (`tree`) - tree, pine, forest, nature, plant, environment
 - Leaf (`leaf`) - leaf, eco mode, sustainability, environment, carbon footprint, green initiative
+- Flower (`flower`) - flower, tulip, bloom, plant, garden, nature
+- Paw (`paw`) - paw, pet, animal, dog, cat, veterinary
+- Fish (`fish`) - fish, seafood, animal, sea, fishing, aquarium
 - Controller (`controller`) - game, play, joystick, gamepad, console, controller, senangwebs, vr, sw-verse
 - Game (`game`) - controller, play, joystick, arcade, entertainment, game, senangwebs, 2d, sw-xperience
+- Dice (`dice`) - dice, game, random, chance, luck, board game
+- Wau (`wau`) - wau, kite, wau bulan, malaysia, traditional, culture
 - Cake (`cake`) - birthday, celebrate, party, dessert, food, cake
+- Cup (`cup`) - cup, coffee, tea, drink, hot, cafe, mug
+- Utensils (`utensils`) - utensils, restaurant, food, fork, knife, dining
+- Bowl (`bowl`) - bowl, noodles, rice, meal, chopsticks, food
+- Apple (`apple`) - apple, fruit, food, healthy, nutrition, education
+- Ice Cream (`ice-cream`) - ice-cream, dessert, popsicle, sweet, lolly, treat
+- Ketupat (`ketupat`) - ketupat, raya, rice cake, malaysia, festive, eid, food
 - Gift (`gift`) - present, reward, bonus, box, surprise, giveaway, gift
 - Trophy (`trophy`) - award, winner, achievement, champion, prize, trophy
 - Medal (`medal`) - award, achievement, winner, badge, ribbon, medal
+- Target (`target`) - target, goal, bullseye, aim, objective, accuracy
+- Dumbbell (`dumbbell`) - dumbbell, gym, fitness, workout, exercise, weight
+- Shuttlecock (`shuttlecock`) - shuttlecock, badminton, sport, racket, birdie, game
 - Pushpin (`pushpin`) - pushpin, pin item, pinned items, keep visible, affix, tack
+- Pushpin Slash (`pushpin-slash`) - pushpin-slash, unpin, detach, remove pin, off
 - Cookie (`cookie`) - cookie, cookie consent, browser storage, privacy preferences, tracking, consent
 - Puzzle (`puzzle`) - puzzle, extension, plugin, add-on, module, integration marketplace
 - Scale (`scale`) - scale, balance, legal, fairness, compliance, weighing
 - Stamp (`stamp`) - stamp, approval stamp, endorsement, certification, rubber stamp, authorize
 - Flask (`flask`) - flask, experiment, experimental, labs, beta features, feature testing
+- Atom (`atom`) - atom, science, physics, molecule, nuclear, react
+- Magnet (`magnet`) - magnet, attract, magnetic, snap, physics, retention
 - Graduation Cap (`graduation-cap`) - graduation cap, education, courses, learning platform, qualification, training, graduation-cap
 - Wrench (`wrench`) - wrench, maintenance, repair, service tools, troubleshooting, technical service
+- Hammer (`hammer`) - hammer, tool, build, repair, construction, carpentry
 - Gavel (`gavel`) - gavel, moderation, ruling, auction, enforcement, policy decision
 - Construction Barrier (`construction-barrier`) - construction barrier, under construction, maintenance mode, work in progress, roadblock, temporarily closed, construction-barrier
+- Lifebuoy (`lifebuoy`) - lifebuoy, support, help, rescue, safety, customer service
 - Crown (`crown`) - crown, premium, vip, pro plan, membership tier, exclusive access
+- Shirt (`shirt`) - shirt, clothing, t-shirt, apparel, fashion, wear
+- Glasses (`glasses`) - glasses, eyewear, vision, spectacles, reading, optical
 - Stethoscope (`stethoscope`) - stethoscope, healthcare, diagnostics, medical consultation, clinical, patient care
 - Pill (`pill`) - pill, medication, prescription, pharmacy, dose, medicine
+- Syringe (`syringe`) - syringe, injection, vaccine, medical, needle, immunization
+- First Aid Kit (`first-aid-kit`) - first-aid-kit, medical, emergency, health, rescue, treatment
+- Heart Pulse (`heart-pulse`) - heart-pulse, heartbeat, health, cardiology, vital signs, medical
+- Tooth (`tooth`) - tooth, dental, dentist, teeth, oral care, health
